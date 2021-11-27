@@ -60,12 +60,12 @@ Proponer y publicar la documentación de dos nuevos análisis centrados en la nu
 ![](https://misovirtual.virtual.uniandes.edu.co/codelabs/etl-integracionFuentes/img/dc489255403206b3.png) 
 | Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
 | -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
-| 1              |                                 |                        |                     |                          |
-| 2              |                                 |                        |                     |                          |
-| 3              |                                 |                        |                     | 1                        |
+| 1. Tipos de aeronaves en Colombia | Cantidad de vuelos por departamentos y por fabricante de aeronaves | Análisis OLAP | Logística en mantenimiento de aeronaves | The OpenSky Network (ver Fuente 3) |
+| 2. Tipos de aeronaves en Colombia | Cantidad de vuelos por aeropuerto y por categoría WTC (_Wake Turbulence Category_) | Análisis OLAP | Logística en operación de aeropuertos | The OpenSky Network (ver Fuente 3) |
 
+A continuación, se presenta la justificación de los dos análisis propuestos:
 
-Incluir:
-* Rol o cargo dentro de una organización que se beneficia de los análisis
-* Dos acciones o decisiones que puede tomar el rol/cargo definido
-* Posibles beneficios para la organización
+| Análisis requeridos o inferidos | Rol o cargo dentro de una organización que se beneficia | Dos acciones o decisiones que puede tomar el rol/cargo | Posibles beneficios para la organización |
+| ------------------------------- | ---------------------- | ------------------- | ------------------------ |
+| 1. Cantidad de vuelos por departamentos y por fabricante de aeronaves | Gerentes y planeadores de mantenimiento de aeronaves en aeropuertos | Ajustar planes de entrenamiento de técnicos de mantenimiento y actualizar la gestión de repuestos según los fabricantes y modelos de aviones que circulan en aeropuertos del país | Asegurar la confiabilidad de las aeronaves luego de las intervenciones rutinarias de mantenimiento y anticiparse a la demanda de repuestos para evitar retraso en vuelos por falta de ellos |
+| 2. Cantidad de vuelos por aeropuerto y por categoría WTC (nivel de turbulencia que genera el avión) | Coordinadores de operación de vuelos en aeropuertos | Revisar o ajustar el nivel de riesgo en la operación del aeropuerto según los cambios en la cantidad de vuelos y la categoría de turbulencia asociada a cada tipo de avión. También, según esta evaluación de riesgo, puede revisar o ajustar los controles operativos asociados a la frecuencia de llegada y salida de vuelos en el aeropuerto | Establecer acciones de control para reducir riesgos operativos en aeropuertos ocasionados por la turbulencia que generan los aviones durante el despegue y el aterrizaje |
