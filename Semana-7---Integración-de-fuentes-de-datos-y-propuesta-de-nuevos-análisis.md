@@ -17,7 +17,7 @@
 * Frecuencia de generación
 * Confiabilidad de la información suministrada
 
-### Fuente 3: 
+### Fuente 3: The OpenSky Network
 #### 1. Descripción corta
 Es de particular interés conocer las características técnicas de los tipos de avión asociados a los registros de vuelos suministrados por Infraestructura Visible, específicamente en el campo _tipo_equipo_. Este campo contiene un código estándar que describe el fabricante y modelo de cada avión. Esta información puede ser útil para las empresas que prestan servicios de mantenimiento en el país, entendiendo que es un sector especializado, con altos estándares de calidad y de una responsabilidad importante.
 #### 2. Proveedor de la fuente
