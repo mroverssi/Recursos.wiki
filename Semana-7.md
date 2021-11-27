@@ -24,3 +24,12 @@
 * Volumen de datos (filas y columnas)
 * Frecuencia de generación
 * Confiabilidad de la información suministrada
+
+## Parte 2: Perfilamiento de datos de la fuente seleccionada
+* Número de registros
+* Periodo de tiempo que reportan los datos
+* Cada campo de la fuente incluir: descripción en texto y estadísticas. 
+* Columnas numéricas: valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes
+* Columnas categóricas: el número de categorías y de valores faltantes y, por cada categoría, el número de registros
+* Incluir histogramas
+* Calidad de los datos: datos faltantes, datos duplicados y datos inconsistentes con imágenes explicativas. 
