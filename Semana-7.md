@@ -52,6 +52,11 @@ Proponer y publicar la documentación de dos nuevos análisis centrados en la nu
 
 ## Parte 1: Documentar los análisis siguiendo el siguiente formato
 ![](https://misovirtual.virtual.uniandes.edu.co/codelabs/etl-integracionFuentes/img/dc489255403206b3.png) 
+| Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
+| -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
+| 1              |                                 |                        |                     |                          |
+| 2              |                                 |                        |                     |                          |
+| 3              |                                 |                        |                     | 1                        |
 Incluir:
 * Rol o cargo dentro de una organización que se beneficia de los análisis
 * Dos acciones o decisiones que puede tomar el rol/cargo definido
