@@ -1,6 +1,6 @@
 # Nuevas fuentes de datos
 
-## Parte1: Fuentes candidatas
+## Parte 1: Fuentes candidatas
 ### Fuente 1: 
 #### 1. Descripción corta:
 #### 2. Proveedor de la fuente
