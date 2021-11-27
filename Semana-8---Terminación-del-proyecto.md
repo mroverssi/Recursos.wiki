@@ -1,0 +1,30 @@
+# Entregable 1.
+
+* Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto
+* Descripción con la justificación de los últimos ajustes realizados
+
+
+# Entregable 2.
+
+* Últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso
+* Código para poderlos ejecutar
+* Descripción corta del análisis e imágenes de los mismos
+
+
+# Entregable 3. Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
+
+
+# Entregable 4. Presentación a la junta directiva
+
+Video de máximo 5 minutos mostrando:
+* Uso de los análisis realizados
+* Actores beneficiados con los análisis
+* Acciones o decisiones que pueden tomar esos actores con los análisis
+* Publicar en Padlet
+
+
+# Entregable 5. Evaluación del video de otro grupo
+
+Publicar evaluación en Padlet. Debe incluir comentarios y calificación asociados a los siguientes criterios:
+* (80%) Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.
+* (20%) Lenguaje utilizado, calidad de las imágenes y del sonido
