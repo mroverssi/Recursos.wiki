@@ -2,6 +2,10 @@
 
 *  con la nueva información entregada por Infraestructura Visible (Etapa 3)
 
+| Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
+| -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
+|                |                                 |                        |                     |                          |
+|                |                                 |                        |                     |                          |
 
 # Entregable 2: Mockups de los análisis propuestos
 
