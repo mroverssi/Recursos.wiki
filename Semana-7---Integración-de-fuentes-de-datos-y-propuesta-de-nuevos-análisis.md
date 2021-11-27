@@ -58,6 +58,9 @@ Proponer y publicar la documentación de dos nuevos análisis centrados en la nu
 
 ## Parte 1: Documentar los análisis siguiendo el siguiente formato
 ![](https://misovirtual.virtual.uniandes.edu.co/codelabs/etl-integracionFuentes/img/dc489255403206b3.png) 
+
+Se propone realizar los siguientes análisis con la información descrita en la Fuente 3: _The OpenSky Network_:
+
 | Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
 | -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
 | 1. Tipos de aeronaves en Colombia | Cantidad de vuelos por departamentos y por fabricante de aeronaves | Análisis OLAP | Logística en mantenimiento de aeronaves | The OpenSky Network (ver Fuente 3) |
