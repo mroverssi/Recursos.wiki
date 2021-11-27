@@ -57,6 +57,8 @@ Proponer y publicar la documentación de dos nuevos análisis centrados en la nu
 | 1              |                                 |                        |                     |                          |
 | 2              |                                 |                        |                     |                          |
 | 3              |                                 |                        |                     | 1                        |
+
+
 Incluir:
 * Rol o cargo dentro de una organización que se beneficia de los análisis
 * Dos acciones o decisiones que puede tomar el rol/cargo definido
