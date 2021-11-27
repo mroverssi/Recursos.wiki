@@ -1,18 +1,20 @@
-# Entregable 1.
+# Entregable 1. Modelo multidimensional
 
 * Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto
 * Descripción con la justificación de los últimos ajustes realizados
 
 
-# Entregable 2.
+# Entregable 2. Últimos análisis desarrollados
 
 * Últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso
 * Código para poderlos ejecutar
 * Descripción corta del análisis e imágenes de los mismos
 
 
-# Entregable 3. Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
+# Entregable 3. Arquitectura de componentes del proyecto
 
+* Diagrama de arquitectura de componentes del proyecto
+* Propuesta de metodología para realizar la última etapa del proyecto
 
 # Entregable 4. Presentación a la junta directiva
 
