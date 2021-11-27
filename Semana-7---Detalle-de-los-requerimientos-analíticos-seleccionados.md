@@ -1,6 +1,6 @@
 # Entregable 1: Documentación de dos análisis propuestos
 
-*  con la nueva información entregada por Infraestructura Visible (Etapa 3)
+Análisis propuestos con la nueva información entregada por Infraestructura Visible (Etapa 3)
 
 | Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
 | -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
