@@ -26,7 +26,6 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 
 ![png](https://github.com/mroverssi/Recursos/blob/main/MockupAnalisis1.jpg)
 
-* [Cubo OLAP actualizado](https://github.com/mroverssi/Recursos/blob/main/OLAP_VUELOS_DB_V4.xlsx)
 
 ## Parte 2: Registro de los mockups propuestos en el Padlet
 
@@ -37,3 +36,4 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 
 ## Parte 2: Avance de la implementación de los análisis
 
+* [Cubo OLAP finalizado](https://github.com/mroverssi/Recursos/blob/main/OLAP_VUELOS_DB_V4.xlsx)
