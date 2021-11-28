@@ -40,16 +40,14 @@ Se selecciona el archivo descrito en la Fuente 1, The OpenSky Network, la cual p
 
 | Nombre columna | Descripción | Tipo de dato | Descripción de datos | Calidad de datos |
 | -------------- | ----------- | ------------ | -------------------- | ---------------- |
-| AircraftDescription | Tipo de aeronave | Categórico | LandPlane, SeaPlane, Gyrocopter, Helicopter, Tilt-wing, Amphibian | No tiene datos nulos |
-| Description |             | Categórico |                      | No tiene datos nulos |
-| Designator |             | Categórico |                      | No tiene datos nulos |
-| EngineCount |             | Numérico |                      | No tiene datos nulos |
-| EngineType |             | Categórico |                      | No tiene datos nulos |
-| ManufacturerCode |             | Texto |                      | No tiene datos nulos |
-| ModelFullName |             | Texto |                      | No tiene datos nulos |
-| WTC |             | Categórico |                      | No tiene datos nulos |
-
-
+| AircraftDescription | Descripción de aeronave | Categórico | LandPlane, SeaPlane, Gyrocopter, Helicopter, Tilt-wing, Amphibian | No tiene datos nulos |
+| Description | Tipo de aeronave | Categórico | 37 categorías | No tiene datos nulos |
+| Designator | Código con fabricante y modelo del avión (_tipo_equipo_) | Categórico | 2.640 categorías | No tiene datos nulos |
+| EngineCount | Número de motores | Numérico | 1, 2, 3, 4, 6, 8 | No tiene datos nulos. Algunos datos son "C" |
+| EngineType | Tipo de motor | Categórico | Turboprop/Turboshaft, Rocket, Jet, Electric, Piston | No tiene datos nulos |
+| ManufacturerCode | Fabricante | Texto | Nombre de la empresa fabricante | No tiene datos nulos |
+| ModelFullName | Nombre del modelo | Texto | Nombre del modelo del avión | No tiene datos nulos. En varios casos, para una misma referencia se encuentran diferentes nombres del modelo |
+| WTC | Wake Turbulence Category | Categórico | L (bajo), L/M (bajo/medio), M (medio), H (alto) | No tiene datos nulos |
 
 
 * Número de registros
