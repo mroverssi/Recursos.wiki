@@ -2,7 +2,7 @@
 
 ## Parte 1: Fuentes candidatas
 
-### Fuente 1: The OpenSky Network
+### Fuente 1: The OpenSky Network - Características de tipos de aeronave
 #### 1. Descripción corta
 En este portal se encuentra el archivo [doc8643AircraftTypes.csv](https://opensky-network.org/datasets/metadata/), el cual contiene características generales de los tipos de aeronaves más comunes, como el fabricante, tipo de areonave, tipo de motor, número de motores, la categoría WTC (nivel de turbulencia que genera el avión durante el despegue o aterrizaje) y un código estándar que describe el fabricante y modelo de cada avión. Este último código se encuentra regisrado en la columna _tipo_equipo_ de la tabla de vuelos suministrada por Infraestructura Visible. 
 
