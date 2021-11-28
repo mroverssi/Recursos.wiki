@@ -116,7 +116,7 @@ CREATE TABLE fact_vuelos (
 
 ## Parte 2: Código asociado al proceso de ETL
 
-
+[Consultar el código asociado al proceso de ETL en este enlace](https://github.com/mroverssi/Recursos/blob/47bf1ee719e06606f2cc2831b252f7374651d4c6/Proyecto%20Final/C%C3%B3digo%20asociado%20al%20proceso%20de%20ETL.py)
 
 ## Parte 3: Resultado final de la base de datos.
 * Estadísticas sobre filas y columnas
