@@ -59,6 +59,8 @@ El archivo fuente contiene 10.020 registros. No están asociados a un periodo de
 * Descripción de los nuevos elementos
 * Scripts de creación de tablas que cambiaron
 
+* [Back up de la base de datos SQL Server](https://github.com/mroverssi/Recursos/blob/main/VUELOS_DB_V4.zip)
+
 ## Parte 2: Código asociado al proceso de ETL
 
 ## Parte 3: Resultado final de la base de datos.
