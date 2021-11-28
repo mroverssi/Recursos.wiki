@@ -6,8 +6,10 @@ Se propone realizar los siguientes análisis con la información adicional entre
 
 | Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
 | -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
-| 1. Tráfico en aeropuertos por clase de tolerabilidad al riesgo | Número de vuelos por aeropuerto según su clasificación de tolerabilidad al riesgo | Tablero de Control | Gestión de Riesgos de Seguridad Operacional | Fuente de Datos suministrada por el cliente: Aeropuertos. Los datos a utilizar son número de vuelos y clase: Tolerabilidad del riesgo del aeropuerto o aeródromo |
+| 1. Tráfico en aeropuertos por clase de tolerabilidad al riesgo | Número de vuelos por aeropuerto según su clasificación de tolerabilidad al riesgo | Tablero de Control | Gestión de Riesgos de Seguridad Operacional | Fuente de Datos suministrada por el cliente: Aeropuertos. Los datos a utilizar son número de vuelos y clase: Tolerabilidad del riesgo del aeropuerto o aeródromo. Matriz de evaluación del riesgo de seguridad operacional* |
 | 2. Vuelos por tipo de operación entre ciudades | Número de vuelos por tipo de vuelo: Charter, Regular, Taxi o Adicionales| Tablero de Control | Logística, Planeación de Rutas | Fuente de Datos suministrada por el cliente: Aeropuertos. Los datos a utilizar son número de vuelos y tipo de vuelo|
+
+*Matriz de evaluación del riesgo de seguridad operacional, usada como fundamento del riesgo de seguridad operacional. Organización de Aviación Civil Internacional 2013.
 
 A continuación, se presenta la justificación de los dos análisis propuestos:
 
