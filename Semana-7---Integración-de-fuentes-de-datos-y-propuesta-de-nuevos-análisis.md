@@ -49,10 +49,8 @@ Se selecciona el archivo descrito en la Fuente 1, The OpenSky Network, la cual p
 | ModelFullName | Nombre del modelo | Texto | Nombre del modelo del avión | No tiene datos nulos. En varios casos, para una misma referencia se encuentran diferentes nombres del modelo |
 | WTC | Wake Turbulence Category | Categórico | L (bajo), L/M (bajo/medio), M (medio), H (alto) | No tiene datos nulos |
 
-* Número de registros: 10.020 registros
-* Periodo de tiempo que reportan los datos: no aplica, solo contiene características técnicas de cada tipo de avión
-* Columnas categóricas: el número de categorías y de valores faltantes y, por cada categoría, el número de registros
-
+El archivo fuente contiene 10.020 registros. No están asociados a un periodo de tiempo, consolidan las características técnicas de cada tipo de avión. A continuación, un resumen de los datos categóricos del archivo: 
+![Tablas_resumen_Fuente_1]( https://github.com/mroverssi/Recursos/blob/main/historia/Tablas_Fuente_1.jpg)
 
 # Entregable 2: Modelo dimensional y proceso ETL
 
