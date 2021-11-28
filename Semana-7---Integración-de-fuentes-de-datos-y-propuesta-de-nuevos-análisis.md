@@ -75,7 +75,7 @@ Se propone realizar los siguientes análisis con la información descrita en la 
 
 | Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
 | -------------- | ------------------------------- | ---------------------- | ------------------- | ------------------------ |
-| 1. Tipos de aeronaves en Colombia | Cantidad de vuelos por departamentos y por fabricante de aeronaves | Análisis OLAP | Logística en mantenimiento de aeronaves | The OpenSky Network (ver Fuente 3) |
+| 1. Tipos de aeronaves en Colombia | Cantidad de vuelos por departamento, aeropuerto y por fabricante de aeronaves | Análisis OLAP | Logística en mantenimiento de aeronaves | The OpenSky Network (ver Fuente 3) |
 | 2. Tipos de aeronaves en Colombia | Cantidad de vuelos por aeropuerto y por categoría WTC (_Wake Turbulence Category_) | Análisis OLAP | Logística en operación de aeropuertos | The OpenSky Network (ver Fuente 3) |
 
 A continuación, se presenta la justificación de los dos análisis propuestos:
