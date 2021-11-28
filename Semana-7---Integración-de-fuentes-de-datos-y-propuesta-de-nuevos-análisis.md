@@ -18,21 +18,34 @@ _The OpenSky Network_ es un portal sin ánimo de lucro que tiene como objetivo a
 * Confiabilidad de la información suministrada: el archivo tiene maneja categorías estándar para las descripciones y no contiene datos nulos. Tiene algunos inconvenientes en el campo _ModelFullName_ dado que, para un mismo tipo de avión, puede llegar a tener varios registros con diferente descripción del nombre completo del modelo. Por esta razón se descarta el uso de este campo.
 
 
-### Fuente 2: 
-#### 1. Descripción corta:
+### Fuente 2: OurAirports
+#### 1. Descripción corta: 
+En este portal (https://ourairports.com/) se encuentra el archivo [airports.csv](https://davidmegginson.github.io/ourairports-data/airports.csv), el cual contiene principalmente el codigo IATA de los aeropuertos, el tipo de aeropuertos ( si esta cerrado, si es un aeropuerto grande, intermedio o pequeño) tiene su georeferenciacion (latitud, longitud), asi como la elevación, continente al que pertenece, municipalidad, nombre del aeropuerto, el codigo iso de la region.
+
+Es de particular interes para nuestro estudio, conocer las caracteristicas anteriores mencionadas acerca de los aeropuertos internacionales con los que se conecta desde colombia, y asi tener diferentes indicadores, como pueden ser: Continente al que se viaja más, Ubicacion geografica, tipo de aeropuerto, entre otros.
+
 #### 2. Proveedor de la fuente
+[El portal OurAirports](https://ourairports.com/about.html), es un sitio dedicado a pasajero y pilotos. OurAirports existe principalmente como un bien público. Cuando Australia obligó al gobierno de EE.UU. a cerrar el acceso público a su servicio Digital Aeronautical Flight Information File (DAFIF) en 2006, dejó de haber una buena fuente de datos de aviación mundial. OurAirports se creó en 2007 principalmente para llenar ese vacío: animamos a los miembros a crear y mantener registros de datos de aeropuertos de todo el mundo, y gestionan más de 40.000 de ellos. Muchos sitios web, aplicaciones para teléfonos inteligentes y otros servicios se basan en los datos de OurAirport, que son de dominio público (no se requiere permiso).
+
+
 #### 3. Características generales de la fuente
-* Volumen de datos (filas y columnas)
-* Frecuencia de generación
-* Confiabilidad de la información suministrada
+* Volumen de datos (filas y columnas): contiene 69063 filas, y 18 columnas
+* Frecuencia de generación: [actualizacion diaria](https://datahub.io/core/airport-codes#automation)
+* Confiabilidad de la información suministrada: El archivo tiene unos campos con descripcion universal como es la iata_code que permite relacionar la informacion con la demas, por otra parte tiene algunos inconvenietes en los campos home_link, wikipedia_link, keywords, los cuales continen muchos valores nulos, por lo que se decidio no utilizarlos. Por otra parte los campos gps_code, local_code, no se consideraron relevantes para el estudio, por lo que no seran tenido encuenta.
 
 ### Fuente 3: 
+[El portal OurAirports](https://ourairports.com/about.html), es un sitio dedicado a pasajero y pilotos. OurAirports existe principalmente como un bien público. Cuando Australia obligó al gobierno de EE.UU. a cerrar el acceso público a su servicio Digital Aeronautical Flight Information File (DAFIF) en 2006, dejó de haber una buena fuente de datos de aviación mundial. OurAirports se creó en 2007 principalmente para llenar ese vacío: animamos a los miembros a crear y mantener registros de datos de aeropuertos de todo el mundo, y gestionan más de 40.000 de ellos. Muchos sitios web, aplicaciones para teléfonos inteligentes y otros servicios se basan en los datos de OurAirport, que son de dominio público (no se requiere permiso).
+
 #### 1. Descripción corta:
+En este portal (https://ourairports.com/) se encuentra el archivo [runways.csv](https://davidmegginson.github.io/ourairports-data/runways.csv), el cual contiene principalmente la informacion acerca de algunos aspectos principales importantes en la infraestructura de los aeropuertos, donde, por medio de la columna airport_indent, podemos relacionar la informacion con la fuente 2 de los aeropuertos. La fuente tiene un id, que identifica cada fila del DataSet, una columna airport_ref que lo relaciono con la fuente 2, asi como la columna airport_id. Tambien tiene el ancho y largo de la pista, en pies, por lo que se debera pasar a metros con el fin de hacer relaciones con las fuentes que venimos manejando en el estudio. 
+
 #### 2. Proveedor de la fuente
+[El portal OurAirports](https://ourairports.com/about.html), es un sitio dedicado a pasajero y pilotos. OurAirports existe principalmente como un bien público. Cuando Australia obligó al gobierno de EE.UU. a cerrar el acceso público a su servicio Digital Aeronautical Flight Information File (DAFIF) en 2006, dejó de haber una buena fuente de datos de aviación mundial. OurAirports se creó en 2007 principalmente para llenar ese vacío: animamos a los miembros a crear y mantener registros de datos de aeropuertos de todo el mundo, y gestionan más de 40.000 de ellos. Muchos sitios web, aplicaciones para teléfonos inteligentes y otros servicios se basan en los datos de OurAirport, que son de dominio público (no se requiere permiso).
+
 #### 3. Características generales de la fuente
-* Volumen de datos (filas y columnas)
-* Frecuencia de generación
-* Confiabilidad de la información suministrada
+* Volumen de datos (filas y columnas): la fuente contiene 42895 filas y 20 columnas.
+* Frecuencia de generación: [actualizacion diaria](https://datahub.io/core/airport-codes#automation)
+* Confiabilidad de la información suministrada: El archivo tiene unos campos que lo relacionan con la fuente 2 como es la airport_ref, airport_ident, tiene campos de interes que complementan a la fuente 2 con el fin de poder realzar comparaciones con nuestros datos en el proyecto, como son los datos de ancho, y largo de la pista; por otra parte tiene algunos inconvenietes en los campos hle_latitude_deg, le_longitude_deg, le_elevation_ft, le_heading_degT, le_displaced_threshold_ft, he_ident, he_latitude_deg, he_longitude_deg, he_elevation_ft, he_heading_degT, he_displaced_threshold_ft, los cuales continen muchos valores nulos, por lo que se decidio no utilizarlos. Finalmente, los campos surface, lighted, closed, le_ident, no se consideraron relevantes para el estudio, por lo que no seran tenido encuenta.
 
 ## Parte 2: Perfilamiento de datos de la fuente seleccionada
 
