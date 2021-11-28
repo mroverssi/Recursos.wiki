@@ -40,14 +40,17 @@ Se selecciona el archivo descrito en la Fuente 1, The OpenSky Network, la cual p
 
 | Nombre columna | Descripción | Tipo de dato | Descripción de datos | Calidad de datos |
 | -------------- | ----------- | ------------ | -------------------- | ---------------- |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
-|                |             |              |                      |                  |
+| AircraftDescription | Tipo de aeronave | Categórico | LandPlane, SeaPlane, Gyrocopter, Helicopter, Tilt-wing, Amphibian | No tiene datos nulos |
+| Description |             | Categórico |                      | No tiene datos nulos |
+| Designator |             | Categórico |                      | No tiene datos nulos |
+| EngineCount |             | Numérico |                      | No tiene datos nulos |
+| EngineType |             | Categórico |                      | No tiene datos nulos |
+| ManufacturerCode |             | Texto |                      | No tiene datos nulos |
+| ModelFullName |             | Texto |                      | No tiene datos nulos |
+| WTC |             | Categórico |                      | No tiene datos nulos |
+
+
+
 
 * Número de registros
 * Periodo de tiempo que reportan los datos
