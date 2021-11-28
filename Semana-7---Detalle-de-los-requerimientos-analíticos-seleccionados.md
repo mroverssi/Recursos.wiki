@@ -38,7 +38,7 @@ _Mockup Análisis 2. Vuelos por tipo de operación _
 
 | Tema Analítico | Dimensiones del Tablero de Control | Facilidad en el uso e interacción | 
 | -------------- | ---------------------------------- | --------------------------------- | 
-| 1.  Vuelos por tipo de operación | La propuesta permite visualizar y filtrar el reporte por Aerolínea, así como meses y años del período que se requiera analizar | Este análisis aporta nueva información a los tomadores de decisión y les permite visualizar los datos más relevantes frente a los tipo de vuelos. Con los filtros disponibles los tomadores de decisión pueden analizar los datos de mayor interés, por ejemplo sobre los tipos de vuelos que están teniendo más o menos participación por Aerolínea y Origen de los vuelos. | 
+| 2.  Vuelos por tipo de operación | La propuesta permite visualizar y filtrar el reporte por Aerolínea, así como meses y años del período que se requiera analizar | Este análisis aporta nueva información a los tomadores de decisión y les permite visualizar los datos más relevantes frente a los tipo de vuelos. Con los filtros disponibles los tomadores de decisión pueden analizar los datos de mayor interés, por ejemplo sobre los tipos de vuelos que están teniendo más o menos participación por Aerolínea y Origen de los vuelos. | 
 
 
 
