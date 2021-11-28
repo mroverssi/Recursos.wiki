@@ -56,7 +56,7 @@ El archivo fuente contiene 10.020 registros. No están asociados a un periodo de
 
 ## Parte 1: Modelo dimensional
 ### Imagen del modelo dimensional
-![](https://github.com/mroverssi/Recursos/blob/f8c802c998f9aecbcdd9e7931b30cb97c7b8d5f2/Proyecto%20Final/DatabaseDiagramfinal.png)
+![](https://github.com/mroverssi/Recursos/blob/6a45858a11cf15e3758decafc8ee0ce7ee9d73d5/Proyecto%20Final/DatabaseDiagramfinalv2.png)
 * Descripción de los nuevos elementos
 * Scripts de creación de tablas que cambiaron
 
