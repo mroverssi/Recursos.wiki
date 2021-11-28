@@ -1,13 +1,12 @@
 # Entregable1: Nuevas fuentes de datos
 
 ## Parte 1: Fuentes candidatas
-### Fuente 1: 
-#### 1. Descripción corta:
+
+### Fuente 1: The OpenSky Network
+#### 1. Descripción corta
+Es de particular interés conocer las características técnicas de los tipos de avión asociados a los registros de vuelos suministrados por Infraestructura Visible, específicamente en el campo _tipo_equipo_. Este campo contiene un código estándar que describe el fabricante y modelo de cada avión. Esta información puede ser útil para las empresas que prestan servicios de mantenimiento en el país, entendiendo que es un sector especializado, con altos estándares de calidad y de una responsabilidad importante.
 #### 2. Proveedor de la fuente
-#### 3. Características generales de la fuente
-* Volumen de datos (filas y columnas)
-* Frecuencia de generación
-* Confiabilidad de la información suministrada
+_The OpenSky Network_ es un portal sin ánimo de lucro que tiene como objetivo ayudar a mejorar la seguridad, confiabilidad y eficiencia del uso del espacio aéreo. En este portal se encuentra el archivo [doc8643AircraftTypes.csv](https://opensky-network.org/datasets/metadata/), el cual contiene características generales de los tipos de aeronaves más comunes, como el fabricante, tipo de areonave, tipo de motor, número de motores y la categoría WTC que indica el nivel de turbulencia que genera el avión durante el despegue o aterrizaje.
 
 ### Fuente 2: 
 #### 1. Descripción corta:
@@ -17,11 +16,13 @@
 * Frecuencia de generación
 * Confiabilidad de la información suministrada
 
-### Fuente 3: The OpenSky Network
-#### 1. Descripción corta
-Es de particular interés conocer las características técnicas de los tipos de avión asociados a los registros de vuelos suministrados por Infraestructura Visible, específicamente en el campo _tipo_equipo_. Este campo contiene un código estándar que describe el fabricante y modelo de cada avión. Esta información puede ser útil para las empresas que prestan servicios de mantenimiento en el país, entendiendo que es un sector especializado, con altos estándares de calidad y de una responsabilidad importante.
+### Fuente 3: 
+#### 1. Descripción corta:
 #### 2. Proveedor de la fuente
-_The OpenSky Network_ es un portal sin ánimo de lucro que tiene como objetivo ayudar a mejorar la seguridad, confiabilidad y eficiencia del uso del espacio aéreo. En este portal se encuentra el archivo [doc8643AircraftTypes.csv](https://opensky-network.org/datasets/metadata/), el cual contiene características generales de los tipos de aeronaves más comunes, como el fabricante, tipo de areonave, tipo de motor, número de motores y la categoría WTC que indica el nivel de turbulencia que genera el avión durante el despegue o aterrizaje.
+#### 3. Características generales de la fuente
+* Volumen de datos (filas y columnas)
+* Frecuencia de generación
+* Confiabilidad de la información suministrada
 
 #### 3. Características generales de la fuente
 * Volumen de datos (filas y columnas)
