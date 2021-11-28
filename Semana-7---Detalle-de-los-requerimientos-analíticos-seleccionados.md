@@ -26,6 +26,10 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 
 ![png](https://github.com/mroverssi/Recursos/blob/main/MockupAnalisis1.jpg)
 
+| Tema Analítico | Dimensiones del Tablero de Control | Facilidad en el uso e interacción | 
+| -------------- | ---------------------------------- | --------------------------------- | 
+| 1. Tráfico en aeropuertos por clase de tolerabilidad al riesgo | La propuesta permite visualizar y filtrar el reporte por Aeropuerto y Municipio, así como meses y años del período que se requiera analizar | Este análisis aporta nueva información a los tomadores de decisión y les permite visualizar los datos más relevantes frente a la tolerabilidad al riesgo. Con los filtros disponibles los tomadores de decisión pueden analizar los datos de su interés  o realizar énfasis en algún aeropuerto y/o municipio en particular. | 
+
 
 Mockup Análisis 2. Vuelos por tipo de operación 
 
