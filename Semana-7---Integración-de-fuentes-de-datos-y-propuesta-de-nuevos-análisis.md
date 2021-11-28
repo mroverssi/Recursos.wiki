@@ -119,8 +119,32 @@ CREATE TABLE fact_vuelos (
 [Consultar el código asociado al proceso de ETL en este enlace](https://github.com/mroverssi/Recursos/blob/47bf1ee719e06606f2cc2831b252f7374651d4c6/Proyecto%20Final/C%C3%B3digo%20asociado%20al%20proceso%20de%20ETL.py)
 
 ## Parte 3: Resultado final de la base de datos.
-* Estadísticas sobre filas y columnas
-* Ejemplos de los registros insertados
+### Dimensión fecha
+
+    +-------+-----------------+------------------+-----------------+
+    |summary|              ano|               mes|        fecha_key|
+    +-------+-----------------+------------------+-----------------+
+    |  count|              108|               108|              108|
+    |   mean|           2014.0|               6.5|             54.5|
+    | stddev|2.594026207002917|3.4681461017635296|31.32091952673165|
+    |    min|             2010|                 1|                1|
+    |    25%|           2012.0|                 3|               27|
+    |    50%|           2014.0|                 6|               54|
+    |    75%|           2016.0|                 9|               81|
+    |    max|             2018|                12|              108|
+    +-------+-----------------+------------------+-----------------+
+        [Row(ano='2010', mes=1, fecha_key=1),
+     Row(ano='2010', mes=2, fecha_key=2),
+     Row(ano='2010', mes=3, fecha_key=3),
+     Row(ano='2010', mes=4, fecha_key=4),
+     Row(ano='2010', mes=5, fecha_key=5)]
+
+    root
+     |-- ano: string (nullable = true)
+     |-- mes: integer (nullable = true)
+     |-- fecha_key: integer (nullable = true)
+    
+
 
 # Entregable 3: Documentación de nuevos análisis
 Proponer y publicar la documentación de dos nuevos análisis centrados en la nueva fuente de datos externa a integrar, usando análisis OLAP o tableros de control. Revisar los análisis propuestos por los otros grupos con el fin de ajustar la propuesta realizada.
