@@ -340,8 +340,7 @@ CREATE TABLE fact_vuelos (
 # Entregable 3: Documentación de nuevos análisis
 Proponer y publicar la documentación de dos nuevos análisis centrados en la nueva fuente de datos externa a integrar, usando análisis OLAP o tableros de control. Revisar los análisis propuestos por los otros grupos con el fin de ajustar la propuesta realizada.
 
-## Parte 1: Documentar los análisis siguiendo el siguiente formato
-![](https://misovirtual.virtual.uniandes.edu.co/codelabs/etl-integracionFuentes/img/dc489255403206b3.png) 
+## Parte 1: Documentar los análisis
 
 Se propone realizar los siguientes análisis con la información descrita en la Fuente 3: _The OpenSky Network_:
 
