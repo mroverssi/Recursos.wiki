@@ -10,25 +10,26 @@
 * Código para poderlos ejecutar
 * Descripción corta del análisis e imágenes de los mismos
 
-##
+## Análisis para identificar rutas con mayor cantidad de sillas desaprovechadas
 
 
-![Rutas vs Sillas desaprovechadas](https://github.com/mroverssi/Recursos/blob/main/Rutas_Sillas_desaprovechadas_Wiki.png)
+![OLAP Rutas vs Sillas desaprovechadas](https://github.com/mroverssi/Recursos/blob/main/Rutas_Sillas_desaprovechadas_Wiki.png)
 
-##
-
-
-![Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
-
-##
+## Análisis para identificar la evolución de la cantidad de vuelos con respecto al nivel de riesgo de aeropuertos
 
 
-![Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
+![OLAP Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
 
-##
+## Análisis para identificar fabricantes y modelos de avión más recurrentes en aeropuertos
 
 
-![Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
+![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
+
+## Análisis para identificar la evolución de la cantidad de vuelos con respecto al nivel de turbulencia que se genera
+
+
+![OLAP Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
+
 # Entregable 3. Arquitectura de componentes del proyecto
 
 * Diagrama de arquitectura de componentes del proyecto
