@@ -36,8 +36,10 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 
 ## Parte 2: Avance de la implementación de los análisis
 
-Con la nueva fuente de información, [The OpenSky Network](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis), se propone analizar los fabricantes y modelos de avión más recurrentes en aeropuertos de Colombia. Esta información está dirigida a gerentes y planeadores de mantenimiento de empresas que prestan este servicio con el objeto de orientar su gestión de entrenamiento a técnicos de mantenimiento y su gestión de aprovisionamiento de repuestos. En el siguiente análisis OLAP se presenta la cantidad de vuelos por aeropuerto, departamento y año, agrupada por fabricante y modelo de las aeronaves. En la imagen, se detecta rápidamente que el modelo de avión que más recurrente en en el aeropuerto BOG es al Airbus A320, información útil para la gestión de mantenimiento de las empresas que hacen mantenimiento a ese tipo de avión.
+Con la nueva fuente de información, [The OpenSky Network](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis), se propone analizar los fabricantes y modelos de avión más recurrentes en aeropuertos de Colombia. Esta información está dirigida a gerentes y planeadores de mantenimiento de empresas que prestan este servicio con el objeto de orientar su gestión de entrenamiento a técnicos de mantenimiento y su gestión de aprovisionamiento de repuestos. En el siguiente análisis OLAP se presenta la cantidad de vuelos por aeropuerto, departamento y año, agrupada por fabricante y modelo de aeronave. En la imagen, se detecta rápidamente que el modelo de avión que más recurrente en en el aeropuerto BOG es al Airbus A320, información útil para la gestión de mantenimiento de las empresas que hacen mantenimiento a ese tipo de avión.
 
 ![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
+
+En el siguiente link se puede descargar el archivo Excel con el análisis OLAP 
 
 * [Análisis OLAP](https://github.com/mroverssi/Recursos/blob/main/OLAP_VUELOS_DB_V4.xlsx)
