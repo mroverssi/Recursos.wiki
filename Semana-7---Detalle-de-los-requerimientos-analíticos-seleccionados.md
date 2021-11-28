@@ -1,6 +1,7 @@
 # Entregable 1: Documentación de dos análisis propuestos
 
 Análisis propuestos con la nueva información entregada por Infraestructura Visible (Etapa 3)
+
 Se propone realizar los siguientes análisis con la información adicional entregada por el cliente:
 
 | Tema Analítico | Análisis requeridos o inferidos | Categoría del análisis | Procesos de negocio | Fuentes de datos y datos |
