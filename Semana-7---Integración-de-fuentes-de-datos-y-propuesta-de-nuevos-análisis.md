@@ -269,7 +269,72 @@ CREATE TABLE fact_vuelos (
      Row(aeropuertos_key=5, iata=None, sigla='ACP', nombre='ACAPULCO', categoria='Aeródromo', clase='1A', tipo='Aerocivil', municipio='Nunchía', departamento='Casanare', propietario='YOLANDA CAMACHO V.', explotador='MARIA A. PACHECO OCHOA', resolucion=' 4895,000', fecha_construccion=datetime.date(2011, 1, 6), fecha_vigencia=datetime.date(2014, 1, 9), Ano='2018', latitud=5.408599853515625, longitud=-71.86940002441406, elevacion='656.0', numero_vuelos_origen=0, longitud_pista=1903.0, ancho_pista=27.0, pbmo=2000.0, estado_actual='Si', fecha_vigencia_inicial=datetime.date(2018, 1, 1), fecha_vigencia_final=datetime.date(2199, 12, 31))]
 
 
+### Dimensión tipo de equipo
+    +-------+-----------+-------------+------------------+------------------+--------------------+--------------------+----+------------------+
+    |summary|tipo_equipo|tipo_aeronave|codigo_descripcion|       EngineCount|      numero_motores|          fabricante| WTC|   tipo_equipo_key|
+    +-------+-----------+-------------+------------------+------------------+--------------------+--------------------+----+------------------+
+    |  count|       4113|         4113|              4113|              4113|                4113|                4113|4113|              4113|
+    |   mean|       null|         null|              null|1.3782534663099002|                null|                null|null|            2057.0|
+    | stddev|       null|         null|              null|0.6746749888689957|                null|                null|null|1187.4651573835756|
+    |    min|       A002|    Amphibian|               A1P|                 1|            Electric|328 SUPPORT SERVICES|   H|                 1|
+    |    25%|       null|         null|              null|               1.0|                null|                null|null|              1029|
+    |    50%|       null|         null|              null|               1.0|                null|                null|null|              2057|
+    |    75%|       null|         null|              null|               2.0|                null|                null|null|              3085|
+    |    max|       ZULU|    Tilt-wing|               T2T|                 C|Turboprop/Turboshaft|       ZLIN AVIATION|   M|              4113|
+    +-------+-----------+-------------+------------------+------------------+--------------------+--------------------+----+------------------+
+   
 
+    [Row(tipo_equipo='A002', tipo_aeronave='Gyrocopter', codigo_descripcion='G1P', EngineCount='1', numero_motores='Piston', fabricante='IRKUT', WTC='L', tipo_equipo_key=1),
+     Row(tipo_equipo='A1', tipo_aeronave='LandPlane', codigo_descripcion='L1P', EngineCount='1', numero_motores='Piston', fabricante='DOUGLAS', WTC='M', tipo_equipo_key=2),
+     Row(tipo_equipo='A10', tipo_aeronave='LandPlane', codigo_descripcion='L2J', EngineCount='2', numero_motores='Jet', fabricante='FAIRCHILD (1)', WTC='M', tipo_equipo_key=3),
+     Row(tipo_equipo='A109', tipo_aeronave='Helicopter', codigo_descripcion='H2T', EngineCount='2', numero_motores='Turboprop/Turboshaft', fabricante='DENEL', WTC='L', tipo_equipo_key=4),
+     Row(tipo_equipo='A109', tipo_aeronave='Helicopter', codigo_descripcion='H2T', EngineCount='2', numero_motores='Turboprop/Turboshaft', fabricante='LEONARDO', WTC='L', tipo_equipo_key=5)]
+
+    root
+     |-- tipo_equipo: string (nullable = true)
+     |-- tipo_aeronave: string (nullable = true)
+     |-- codigo_descripcion: string (nullable = true)
+     |-- EngineCount: string (nullable = true)
+     |-- numero_motores: string (nullable = true)
+     |-- fabricante: string (nullable = true)
+     |-- WTC: string (nullable = true)
+     |-- tipo_equipo_key: integer (nullable = true)
+    
+### Tabla de hechos
+
+    +-------+------------------+-----------------+------------------+-----------------+-----------------+-----------------+-----------------+------------------+-----------+------------------+-----------------+------------------+-----------------+
+    |summary|            vuelos|           sillas|         pasajeros|   carga_ofrecida|      carga_bordo|        fecha_key|      empresa_key| tipo_de_vuelo_key|trafico_key|        origen_key|      destino_key|   tipo_equipo_key|       vuelos_key|
+    +-------+------------------+-----------------+------------------+-----------------+-----------------+-----------------+-----------------+------------------+-----------+------------------+-----------------+------------------+-----------------+
+    |  count|            166793|           166793|            166793|           166793|           166789|           166793|           166793|            166793|     166793|            166793|           166793|            166793|           166793|
+    |   mean| 8.822318682438711|600.2692379176584|485.85709831947383|27301.08542924463|2938.749150123809|43.51786945495314|88.86118722008717| 3.762382114357317|        2.0| 690.0693194558525|682.1158741673811| 1461.038083132985|          83397.0|
+    | stddev|27.995223566652285|3367.069105112676|2714.3737867848613|184423.2496021538|17777.47236697255|23.84931076872443|46.79968773299414|0.4797414593563274|        0.0|483.09749515022935|480.3626619681924|1040.4169032913833|48149.13606182358|
+    |    min|                 0|                0|                 0|              0.0|              0.0|                1|                5|                 1|          2|                44|               44|                68|                1|
+    |    25%|                 1|                0|                 2|              0.0|              0.0|               24|               46|                 4|          2|               350|              350|               580|            41691|
+    |    50%|                 1|                0|                 4|              0.0|             45.0|               43|              108|                 4|          2|               417|              417|               847|            83385|
+    |    75%|                 4|                0|                19|              0.0|            260.0|               63|              129|                 4|          2|              1220|             1189|              2896|           125078|
+    |    max|              2004|            81019|             65195|        4758000.0|         467438.0|              108|              160|                 4|          2|              1461|             1461|              4055|           166793|
+    +-------+------------------+-----------------+------------------+-----------------+-----------------+-----------------+-----------------+------------------+-----------+------------------+-----------------+------------------+-----------------+
+    
+    root
+     |-- vuelos: integer (nullable = true)
+     |-- sillas: integer (nullable = false)
+     |-- pasajeros: integer (nullable = false)
+     |-- carga_ofrecida: float (nullable = true)
+     |-- carga_bordo: float (nullable = true)
+     |-- fecha_key: integer (nullable = true)
+     |-- empresa_key: integer (nullable = true)
+     |-- tipo_de_vuelo_key: integer (nullable = true)
+     |-- trafico_key: integer (nullable = true)
+     |-- origen_key: integer (nullable = true)
+     |-- destino_key: integer (nullable = true)
+     |-- tipo_equipo_key: integer (nullable = true)
+     |-- vuelos_key: integer (nullable = true)
+    
+    [Row(vuelos=1, sillas=0, pasajeros=0, carga_ofrecida=0.0, carga_bordo=0.0, fecha_key=67, empresa_key=87, tipo_de_vuelo_key=4, trafico_key=2, origen_key=1188, destino_key=1203, tipo_equipo_key=847, vuelos_key=1),
+     Row(vuelos=1, sillas=0, pasajeros=0, carga_ofrecida=0.0, carga_bordo=0.0, fecha_key=67, empresa_key=87, tipo_de_vuelo_key=4, trafico_key=2, origen_key=1188, destino_key=1203, tipo_equipo_key=846, vuelos_key=2),
+     Row(vuelos=1, sillas=0, pasajeros=0, carga_ofrecida=0.0, carga_bordo=0.0, fecha_key=56, empresa_key=139, tipo_de_vuelo_key=4, trafico_key=2, origen_key=56, destino_key=1202, tipo_equipo_key=2271, vuelos_key=3),
+     Row(vuelos=1, sillas=0, pasajeros=0, carga_ofrecida=0.0, carga_bordo=0.0, fecha_key=56, empresa_key=139, tipo_de_vuelo_key=4, trafico_key=2, origen_key=56, destino_key=1202, tipo_equipo_key=2270, vuelos_key=4),
+     Row(vuelos=1, sillas=18, pasajeros=1, carga_ofrecida=209.0, carga_bordo=0.0, fecha_key=37, empresa_key=15, tipo_de_vuelo_key=3, trafico_key=2, origen_key=375, destino_key=1202, tipo_equipo_key=1309, vuelos_key=5)]
 
 
 # Entregable 3: Documentación de nuevos análisis
