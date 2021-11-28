@@ -22,6 +22,10 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 
 ## Parte 1: Imagen de los mockups propuestos
 
+ Mockup Análisis 1. Tráfico en aeropuertos por clase de tolerabilidad al riesgo 
+
+![png](https://github.com/MIAD-Modelo-Datos/E61_202115/blob/main/Modelo%20Dimensional2.jpg)
+
 ## Parte 2: Registro de los mockups propuestos en el Padlet
 
 
