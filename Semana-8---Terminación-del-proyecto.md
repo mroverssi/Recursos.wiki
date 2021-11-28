@@ -10,7 +10,25 @@
 * Código para poderlos ejecutar
 * Descripción corta del análisis e imágenes de los mismos
 
+##
 
+
+![Rutas vs Sillas desaprovechadas](https://github.com/mroverssi/Recursos/blob/main/Rutas_Sillas_desaprovechadas_Wiki.png)
+
+##
+
+
+![Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
+
+##
+
+
+![Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
+
+##
+
+
+![Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
 # Entregable 3. Arquitectura de componentes del proyecto
 
 * Diagrama de arquitectura de componentes del proyecto
