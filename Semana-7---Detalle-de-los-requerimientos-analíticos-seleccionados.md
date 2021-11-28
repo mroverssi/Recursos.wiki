@@ -29,10 +29,11 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 
 Mockup Análisis 2. Vuelos por tipo de operación 
 
-![png](https://github.com/mroverssi/Recursos/blob/main/MockupAnalisis1.jpg)
+![png](https://github.com/mroverssi/Recursos/blob/main/MockupAnalisis2.jpg)
 
 
 ## Parte 2: Registro de los mockups propuestos en el Padlet
+
 
 
 # Entregable 3: Avance de la implementación
