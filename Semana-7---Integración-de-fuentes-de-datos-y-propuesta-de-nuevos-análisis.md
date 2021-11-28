@@ -8,6 +8,15 @@ Es de particular interés conocer las características técnicas de los tipos de
 #### 2. Proveedor de la fuente
 _The OpenSky Network_ es un portal sin ánimo de lucro que tiene como objetivo ayudar a mejorar la seguridad, confiabilidad y eficiencia del uso del espacio aéreo. En este portal se encuentra el archivo [doc8643AircraftTypes.csv](https://opensky-network.org/datasets/metadata/), el cual contiene características generales de los tipos de aeronaves más comunes, como el fabricante, tipo de areonave, tipo de motor, número de motores y la categoría WTC que indica el nivel de turbulencia que genera el avión durante el despegue o aterrizaje.
 
+#### 3. Características generales de la fuente
+* Volumen de datos (filas y columnas)
+Contiene 10.020 registros y 8 columnas
+* Frecuencia de generación
+Actualización mensual
+* Confiabilidad de la información suministrada
+El archivo tiene maneja categorías estándar para las descripciones y no contiene datos nulos. Tiene algunos inconvenientes en el campo _ModelFullName_ dado que, para un mismo tipo de avión, puede llegar a tener varios registros con diferente descripción del nombre completo del modelo. Por esta razón se descarta el uso de este campo.
+
+
 ### Fuente 2: 
 #### 1. Descripción corta:
 #### 2. Proveedor de la fuente
@@ -23,14 +32,6 @@ _The OpenSky Network_ es un portal sin ánimo de lucro que tiene como objetivo a
 * Volumen de datos (filas y columnas)
 * Frecuencia de generación
 * Confiabilidad de la información suministrada
-
-#### 3. Características generales de la fuente
-* Volumen de datos (filas y columnas)
-Contiene 10.020 registros y 8 columnas
-* Frecuencia de generación
-Actualización mensual
-* Confiabilidad de la información suministrada
-El archivo tiene maneja categorías estándar para las descripciones y no contiene datos nulos. Tiene algunos inconvenientes en el campo _ModelFullName_ dado que, para un mismo tipo de avión, puede llegar a tener varios registros con diferente descripción del nombre completo del modelo. Por esta razón se descarta el uso de este campo.
 
 ## Parte 2: Perfilamiento de datos de la fuente seleccionada
 * Número de registros
