@@ -59,7 +59,7 @@ El archivo fuente contiene 10.020 registros. No están asociados a un periodo de
 ![](https://github.com/mroverssi/Recursos/blob/6a45858a11cf15e3758decafc8ee0ce7ee9d73d5/Proyecto%20Final/DatabaseDiagramfinalv2.png)
 ### Descripción de los nuevos elementos
 ![](https://github.com/mroverssi/Recursos/blob/2453e2f005a47344e64006eea58f830023f5dd99/Proyecto%20Final/nueva%20dimension.png)
-Se agregó una nueva dimensión llamada **Tipo de equipo** que incluye los atributos _tipo_aeronave_, _EngineCount_, _numero_motores_, _fabricante_ y _WTC_. La descripción de estás variables las puede encontrar en la sección 
+Se agregó una nueva dimensión llamada **Tipo de equipo** que incluye los atributos _tipo_aeronave_, _EngineCount_, _numero_motores_, _fabricante_ y _WTC_. La descripción de estás variables las puede encontrar en la sección de [Perfilamiento](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#parte-2-perfilamiento-de-datos-de-la-fuente-seleccionada)
 * Scripts de creación de tablas que cambiaron
 
 * [Back up de la base de datos SQL Server](https://github.com/mroverssi/Recursos/blob/main/VUELOS_DB_V4.zip)
