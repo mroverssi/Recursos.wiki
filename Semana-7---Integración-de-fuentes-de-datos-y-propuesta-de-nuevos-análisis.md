@@ -43,20 +43,16 @@ Se selecciona el archivo descrito en la Fuente 1, The OpenSky Network, la cual p
 | AircraftDescription | Descripción de aeronave | Categórico | LandPlane, SeaPlane, Gyrocopter, Helicopter, Tilt-wing, Amphibian | No tiene datos nulos |
 | Description | Tipo de aeronave | Categórico | 37 categorías | No tiene datos nulos |
 | Designator | Código con fabricante y modelo del avión (_tipo_equipo_) | Categórico | 2.640 categorías | No tiene datos nulos |
-| EngineCount | Número de motores | Numérico | 1, 2, 3, 4, 6, 8 | No tiene datos nulos. Algunos datos son "C" |
+| EngineCount | Número de motores | Categórico | 1, 2, 3, 4, 6, 8 | No tiene datos nulos. Algunos datos son "C" |
 | EngineType | Tipo de motor | Categórico | Turboprop/Turboshaft, Rocket, Jet, Electric, Piston | No tiene datos nulos |
 | ManufacturerCode | Fabricante | Texto | Nombre de la empresa fabricante | No tiene datos nulos |
 | ModelFullName | Nombre del modelo | Texto | Nombre del modelo del avión | No tiene datos nulos. En varios casos, para una misma referencia se encuentran diferentes nombres del modelo |
 | WTC | Wake Turbulence Category | Categórico | L (bajo), L/M (bajo/medio), M (medio), H (alto) | No tiene datos nulos |
 
-
-* Número de registros
-* Periodo de tiempo que reportan los datos
-* Cada campo de la fuente incluir: descripción en texto y estadísticas. 
-* Columnas numéricas: valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes
+* Número de registros: 10.020 registros
+* Periodo de tiempo que reportan los datos: no aplica, solo contiene características técnicas de cada tipo de avión
 * Columnas categóricas: el número de categorías y de valores faltantes y, por cada categoría, el número de registros
-* Incluir histogramas
-* Calidad de los datos: datos faltantes, datos duplicados y datos inconsistentes con imágenes explicativas. 
+
 
 # Entregable 2: Modelo dimensional y proceso ETL
 
