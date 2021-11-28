@@ -4,7 +4,7 @@
 
 ### Fuente 1: The OpenSky Network
 #### 1. Descripción corta
-En este portal se encuentra el archivo [doc8643AircraftTypes.csv](https://opensky-network.org/datasets/metadata/), el cual contiene características generales de los tipos de aeronaves más comunes, como el fabricante, tipo de areonave, tipo de motor, número de motores, la categoría WTC (nivel de turbulencia que genera el avión durante el despegue o aterrizaje) y un código estándar que describe el fabricante y modelo de cada avión. Este último código se encuentra regisrado en el campo _tipo_equipo_ de la tabla de vuelos suministrada por Infraestructura Visible. 
+En este portal se encuentra el archivo [doc8643AircraftTypes.csv](https://opensky-network.org/datasets/metadata/), el cual contiene características generales de los tipos de aeronaves más comunes, como el fabricante, tipo de areonave, tipo de motor, número de motores, la categoría WTC (nivel de turbulencia que genera el avión durante el despegue o aterrizaje) y un código estándar que describe el fabricante y modelo de cada avión. Este último código se encuentra regisrado en la columna _tipo_equipo_ de la tabla de vuelos suministrada por Infraestructura Visible. 
 
 Es de particular interés conocer las características técnicas de los tipos de avión que transitan por el territorio nacional porque esta información puede ser útil para las empresas que prestan servicios de mantenimiento en el país, entendiendo que es un sector especializado, con altos estándares de calidad y de una responsabilidad importante.
 
@@ -35,6 +35,20 @@ _The OpenSky Network_ es un portal sin ánimo de lucro que tiene como objetivo a
 * Confiabilidad de la información suministrada
 
 ## Parte 2: Perfilamiento de datos de la fuente seleccionada
+
+Se selecciona el archivo descrito en la Fuente 1, The OpenSky Network, la cual presenta las siguientes características:
+
+| Nombre columna | Descripción | Tipo de dato | Descripción de datos | Calidad de datos |
+| -------------- | ----------- | ------------ | -------------------- | ---------------- |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+|                |             |              |                      |                  |
+
 * Número de registros
 * Periodo de tiempo que reportan los datos
 * Cada campo de la fuente incluir: descripción en texto y estadísticas. 
