@@ -57,7 +57,8 @@ El archivo fuente contiene 10.020 registros. No están asociados a un periodo de
 ## Parte 1: Modelo dimensional
 ### Imagen del modelo dimensional
 ![](https://github.com/mroverssi/Recursos/blob/6a45858a11cf15e3758decafc8ee0ce7ee9d73d5/Proyecto%20Final/DatabaseDiagramfinalv2.png)
-* Descripción de los nuevos elementos
+### Descripción de los nuevos elementos
+![](https://github.com/mroverssi/Recursos/blob/6a45858a11cf15e3758decafc8ee0ce7ee9d73d5/Proyecto%20Final/DatabaseDiagramfinalv2.png)
 * Scripts de creación de tablas que cambiaron
 
 * [Back up de la base de datos SQL Server](https://github.com/mroverssi/Recursos/blob/main/VUELOS_DB_V4.zip)
