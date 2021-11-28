@@ -144,6 +144,132 @@ CREATE TABLE fact_vuelos (
      |-- mes: integer (nullable = true)
      |-- fecha_key: integer (nullable = true)
     
+### Dimensión empresa
+
+    +-------+--------------------+-----------------+
+    |summary|             empresa|      empresa_key|
+    +-------+--------------------+-----------------+
+    |  count|                 162|              162|
+    |   mean|                null|             81.5|
+    | stddev|                null|46.90948731333567|
+    |    min|"SERVICIO AÉREO R...|                1|
+    |    25%|                null|               41|
+    |    50%|                null|               81|
+    |    75%|                null|              122|
+    |    max|      WESTERN GLOBAL|              162|
+    +-------+--------------------+-----------------+
+    
+    [Row(empresa='"SERVICIO AÉREO REGIONAL ""REGAIR"" CIA. LTDA."', empresa_key=1),
+     Row(empresa='21 AIR', empresa_key=2),
+     Row(empresa='ABSA', empresa_key=3),
+     Row(empresa='ABX AIR INC SUCURSAL COLOMBIANA', empresa_key=4),
+     Row(empresa='AER CARIBE LIMITADA', empresa_key=5)]
+
+    root
+     |-- empresa: string (nullable = true)
+     |-- empresa_key: integer (nullable = true)
+    
+### Dimensión tipo de vuelo
+    +-------+----------+------------------+
+    |summary|tipo_vuelo| tipo_de_vuelo_key|
+    +-------+----------+------------------+
+    |  count|         4|                 4|
+    |   mean|      null|               2.5|
+    | stddev|      null|1.2909944487358056|
+    |    min|         A|                 1|
+    |    25%|      null|                 1|
+    |    50%|      null|                 2|
+    |    75%|      null|                 3|
+    |    max|         T|                 4|
+    +-------+----------+------------------+
+    
+    [Row(tipo_vuelo='A', tipo_de_vuelo_key=1),
+     Row(tipo_vuelo='C', tipo_de_vuelo_key=2),
+     Row(tipo_vuelo='R', tipo_de_vuelo_key=3),
+     Row(tipo_vuelo='T', tipo_de_vuelo_key=4)]
+
+    root
+     |-- tipo_vuelo: string (nullable = true)
+     |-- tipo_de_vuelo_key: integer (nullable = true)
+    
+
+### Dimensión tráfico
+
+    +-------+-------+------------------+
+    |summary|trafico|       trafico_key|
+    +-------+-------+------------------+
+    |  count|      2|                 2|
+    |   mean|   null|               1.5|
+    | stddev|   null|0.7071067811865476|
+    |    min|      I|                 1|
+    |    25%|   null|                 1|
+    |    50%|   null|                 1|
+    |    75%|   null|                 2|
+    |    max|      N|                 2|
+    +-------+-------+------------------+
+    
+    [Row(trafico='I', trafico_key=1), Row(trafico='N', trafico_key=2)]
+
+    root
+     |-- trafico: string (nullable = true)
+     |-- trafico_key: integer (nullable = true)
+    
+### Dimensión aeropuertos
+
+
+    root
+     |-- aeropuertos_key: integer (nullable = true)
+     |-- iata: string (nullable = true)
+     |-- sigla: string (nullable = true)
+     |-- nombre: string (nullable = true)
+     |-- categoria: string (nullable = true)
+     |-- clase: string (nullable = true)
+     |-- tipo: string (nullable = true)
+     |-- municipio: string (nullable = true)
+     |-- departamento: string (nullable = true)
+     |-- propietario: string (nullable = false)
+     |-- explotador: string (nullable = true)
+     |-- resolucion: string (nullable = false)
+     |-- fecha_construccion: date (nullable = true)
+     |-- fecha_vigencia: date (nullable = true)
+     |-- Ano: string (nullable = true)
+     |-- latitud: float (nullable = true)
+     |-- longitud: float (nullable = true)
+     |-- elevacion: string (nullable = true)
+     |-- numero_vuelos_origen: integer (nullable = true)
+     |-- longitud_pista: float (nullable = true)
+     |-- ancho_pista: float (nullable = true)
+     |-- pbmo: float (nullable = false)
+     |-- estado_actual: string (nullable = false)
+     |-- fecha_vigencia_inicial: date (nullable = true)
+     |-- fecha_vigencia_final: date (nullable = true)
+    
+    +-------+------------------+----+-----+---------+---------+-----+---------+---------+------------+------------------+-----------------+----------+------------------+-----------------+------------------+------------------+--------------------+------------------+------------------+-----------------+-------------+
+    |summary|   aeropuertos_key|iata|sigla|   nombre|categoria|clase|     tipo|municipio|departamento|       propietario|       explotador|resolucion|               Ano|          latitud|          longitud|         elevacion|numero_vuelos_origen|    longitud_pista|       ancho_pista|             pbmo|estado_actual|
+    +-------+------------------+----+-----+---------+---------+-----+---------+---------+------------+------------------+-----------------+----------+------------------+-----------------+------------------+------------------+--------------------+------------------+------------------+-----------------+-------------+
+    |  count|              1461| 323| 1461|     1461|     1461| 1461|     1461|     1461|        1461|              1461|             1461|      1461|              1461|             1461|              1461|              1461|                1461|              1461|              1461|             1461|         1461|
+    |   mean|             731.0|null| null|     null|     null|  4.0|     null|     null|        null|               0.0|             null|       0.0|2016.0465434633813|5.656007543685582|-73.09078672436473| 988.6413415468857|  13264.461327857633|1145.0082135523614|21.677618069815196|3972.075975359343|         null|
+    | stddev|421.89868452034784|null| null|     null|     null|  0.0|     null|     null|        null|               0.0|             null|       0.0|1.3973642126523005|2.342837334130854|2.2161840674625197|1461.0524293854064|  157415.06779095015| 1381.206819420859|24.350538770879627|7101.937589395999|         null|
+    |    min|                 1| ACD|  7FO| ACAPULCO|Aeródromo|   0B|Aerocivil|  Acacías|    Amazonas|                 0|             ACAF|     2,279|              2014|          -1.7525|          -81.7113|               0.0|                   0|               0.0|               0.0|              0.0|           No|
+    |    25%|               366|null| null|     null|     null|  4.0|     null|     null|        null|               0.0|             null|       0.0|            2015.0|           4.3625|          -74.8308|             377.0|                   0|             209.0|               4.0|            500.0|         null|
+    |    50%|               731|null| null|     null|     null|  4.0|     null|     null|        null|               0.0|             null|       0.0|            2016.0|           5.2897|          -72.7478|             567.0|                   2|             702.0|              14.0|           2000.0|         null|
+    |    75%|              1096|null| null|     null|     null|  4.0|     null|     null|        null|               0.0|             null|       0.0|            2017.0|           6.8964|          -71.6004|             796.0|                 250|            1535.0|              30.0|           3500.0|         null|
+    |    max|              1461| VVC|  ZPS|YARIGUIES| Regional|   UL|  Público| Zapatoca|     Vichada|YOLANDA CAMACHO V.|VITIS OLEI S.A.S.|         0|              2018|          13.3572|          -67.0776|             992.0|             5057074|           12279.0|             169.0|          63196.0|           Si|
+    +-------+------------------+----+-----+---------+---------+-----+---------+---------+------------+------------------+-----------------+----------+------------------+-----------------+------------------+------------------+--------------------+------------------+------------------+-----------------+-------------+
+    
+
+
+
+
+
+    [Row(aeropuertos_key=1, iata=None, sigla='ACP', nombre='ACAPULCO', categoria='Aeródromo', clase='1A', tipo='Aerocivil', municipio='Nunchía', departamento='Casanare', propietario='YOLANDA CAMACHO V.', explotador='MARIA A. PACHECO OCHOA', resolucion=' 4895,000', fecha_construccion=datetime.date(2011, 1, 6), fecha_vigencia=datetime.date(2014, 1, 9), Ano='2014', latitud=5.408599853515625, longitud=-71.86940002441406, elevacion='656.0', numero_vuelos_origen=0, longitud_pista=84.0, ancho_pista=15.0, pbmo=2000.0, estado_actual='No', fecha_vigencia_inicial=datetime.date(2011, 1, 6), fecha_vigencia_final=datetime.date(2014, 12, 31)),
+     Row(aeropuertos_key=2, iata=None, sigla='ACP', nombre='ACAPULCO', categoria='Aeródromo', clase='1A', tipo='Privado', municipio='Nunchía', departamento='Casanare', propietario='YOLANDA CAMACHO V.', explotador='MARIA A. PACHECO OCHOA', resolucion=' 4895,000', fecha_construccion=datetime.date(2011, 1, 6), fecha_vigencia=datetime.date(2014, 1, 9), Ano='2015', latitud=5.408599853515625, longitud=-71.86940002441406, elevacion='656.0', numero_vuelos_origen=0, longitud_pista=43.0, ancho_pista=15.0, pbmo=2000.0, estado_actual='No', fecha_vigencia_inicial=datetime.date(2015, 1, 1), fecha_vigencia_final=datetime.date(2015, 12, 31)),
+     Row(aeropuertos_key=3, iata=None, sigla='ACP', nombre='ACAPULCO', categoria='Aeródromo', clase='1A', tipo='Público', municipio='Nunchía', departamento='Casanare', propietario='YOLANDA CAMACHO V.', explotador='MARIA A. PACHECO OCHOA', resolucion=' 4895,000', fecha_construccion=datetime.date(2011, 1, 6), fecha_vigencia=datetime.date(2014, 1, 9), Ano='2016', latitud=5.408599853515625, longitud=-71.86940002441406, elevacion='656.0', numero_vuelos_origen=0, longitud_pista=10.0, ancho_pista=23.0, pbmo=2000.0, estado_actual='No', fecha_vigencia_inicial=datetime.date(2016, 1, 1), fecha_vigencia_final=datetime.date(2016, 12, 31)),
+     Row(aeropuertos_key=4, iata=None, sigla='ACP', nombre='ACAPULCO', categoria='Aeródromo', clase='1A', tipo='Público', municipio='Nunchía', departamento='Casanare', propietario='YOLANDA CAMACHO V.', explotador='MARIA A. PACHECO OCHOA', resolucion=' 4895,000', fecha_construccion=datetime.date(2011, 1, 6), fecha_vigencia=datetime.date(2014, 1, 9), Ano='2017', latitud=5.408599853515625, longitud=-71.86940002441406, elevacion='656.0', numero_vuelos_origen=0, longitud_pista=1502.0, ancho_pista=16.0, pbmo=2000.0, estado_actual='No', fecha_vigencia_inicial=datetime.date(2017, 1, 1), fecha_vigencia_final=datetime.date(2017, 12, 31)),
+     Row(aeropuertos_key=5, iata=None, sigla='ACP', nombre='ACAPULCO', categoria='Aeródromo', clase='1A', tipo='Aerocivil', municipio='Nunchía', departamento='Casanare', propietario='YOLANDA CAMACHO V.', explotador='MARIA A. PACHECO OCHOA', resolucion=' 4895,000', fecha_construccion=datetime.date(2011, 1, 6), fecha_vigencia=datetime.date(2014, 1, 9), Ano='2018', latitud=5.408599853515625, longitud=-71.86940002441406, elevacion='656.0', numero_vuelos_origen=0, longitud_pista=1903.0, ancho_pista=27.0, pbmo=2000.0, estado_actual='Si', fecha_vigencia_inicial=datetime.date(2018, 1, 1), fecha_vigencia_final=datetime.date(2199, 12, 31))]
+
+
+
 
 
 # Entregable 3: Documentación de nuevos análisis
