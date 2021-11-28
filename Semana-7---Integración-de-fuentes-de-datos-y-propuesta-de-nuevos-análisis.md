@@ -97,7 +97,9 @@ CREATE TABLE fact_vuelos (
 	
 )
 ```
-* [Back up de la base de datos SQL Server](https://github.com/mroverssi/Recursos/blob/main/VUELOS_DB_V4.zip)
+[Puede consultar el archivo completo de SQL acá](https://github.com/mroverssi/Recursos/blob/f51475b599ade63f647a6521268c519e5b2c14c0/Proyecto%20Final/SQLQuery%20creacion%20de%20tablas%20semana%207.sql)
+### Backup de la base de datos 
+[Back up de la base de datos SQL Server](https://github.com/mroverssi/Recursos/blob/main/VUELOS_DB_V4.zip)
 
 ## Parte 2: Código asociado al proceso de ETL
 
