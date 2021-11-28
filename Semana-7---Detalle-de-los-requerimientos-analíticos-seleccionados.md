@@ -33,7 +33,7 @@ A continuación, se presenta la justificación de los dos análisis propuestos:
 # Entregable 3: Avance de la implementación
 
 ## Parte 1: Avance del proceso ETL
-
+[Notebook asociado al proceso de ETL](https://github.com/mroverssi/Recursos/blob/2dee2a76d9b7e5e93cba2a9253c554f53e421846/Proyecto%20Final/Notebook%20ETL.ipynb)
 ## Parte 2: Avance de la implementación de los análisis
 
 Con la nueva fuente de información, [The OpenSky Network](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis), se propone analizar los fabricantes y modelos de avión más recurrentes en aeropuertos de Colombia. Esta información está dirigida a gerentes y planeadores de mantenimiento de empresas que prestan este servicio con el objeto de orientar su gestión de entrenamiento a técnicos de mantenimiento y su gestión de aprovisionamiento de repuestos. En el siguiente análisis OLAP se presenta la cantidad de vuelos por aeropuerto, departamento y año, agrupada por fabricante y modelo de aeronave. En la imagen, se detecta rápidamente que el modelo de avión que más recurrente en en el aeropuerto BOG es al Airbus A320, información útil para la gestión de mantenimiento de las empresas que hacen mantenimiento a ese tipo de avión.
