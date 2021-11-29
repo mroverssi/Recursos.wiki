@@ -50,6 +50,8 @@ _Mockup Análisis 2. Vuelos por tipo de operación _
 # Entregable 3: Avance de la implementación
 
 ## Parte 1: Avance del proceso ETL
+![](https://github.com/mroverssi/Recursos/blob/c6ebce46fdc4c4c1e6fdb1f78c5022b3bff32fc4/Proyecto%20Final/ETL1.jpg)
+![](https://github.com/mroverssi/Recursos/blob/c6ebce46fdc4c4c1e6fdb1f78c5022b3bff32fc4/Proyecto%20Final/ETL2.jpg)
 [Notebook asociado al proceso de ETL](https://github.com/mroverssi/Recursos/blob/2dee2a76d9b7e5e93cba2a9253c554f53e421846/Proyecto%20Final/Notebook%20ETL.ipynb)
 ## Parte 2: Avance de la implementación de los análisis
 
