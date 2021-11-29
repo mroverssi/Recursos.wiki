@@ -2,7 +2,8 @@
 
 ## Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto
 ![](https://github.com/mroverssi/Recursos/blob/06cfebb27b72e050be0173eae8ad07d28c71b022/Proyecto%20Final/DatabaseDiagramfinalv2.png)
-* Descripción con la justificación de los últimos ajustes realizados
+## Descripción con la justificación de los últimos ajustes realizados
+Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de equipo" y los analísis propuestos a partir de está dimensión. 
 
 
 # Entregable 2. Últimos análisis desarrollados
