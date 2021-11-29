@@ -60,3 +60,5 @@ Con la nueva fuente de información, [The OpenSky Network](https://github.com/mr
 En el siguiente link se puede descargar el archivo Excel con el análisis OLAP 
 
 * [Análisis OLAP](https://github.com/mroverssi/Recursos/blob/main/OLAP_VUELOS_DB_V4.xlsx)
+
+* [Tablero de modelo multidimensional](https://app.powerbi.com/view?r=eyJrIjoiNGZmYmMzMzQtMzQyMC00N2FmLTk3NWMtYmIyMWIzNmJhMDkyIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection3df32b8f9a0947d92832)
