@@ -1,6 +1,7 @@
 # Entregable 1. Modelo multidimensional
 
-* Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto
+## Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto
+![](https://github.com/mroverssi/Recursos/blob/06cfebb27b72e050be0173eae8ad07d28c71b022/Proyecto%20Final/DatabaseDiagramfinalv2.png)
 * Descripción con la justificación de los últimos ajustes realizados
 
 
