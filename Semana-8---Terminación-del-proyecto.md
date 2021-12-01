@@ -37,7 +37,7 @@ Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de e
 * Diagrama de arquitectura de componentes del proyecto
 
 La arquitectura contiene cuatro componentes que van desde la ingesta de la data hasta el uso de aplicaciones para su análisis. El modelo de arquitectura propuesto permite realizar los análisis requeridos para responder las preguntas del negocio y generar información que permita tomar decisiones, los análisis se desarrollaron a través de Cubos OLAP y Tableros de Control, en las herramientas allí descritas.
-Una vez se realizaron los procesos de ingesta de datos, estos se consolidaron en archivos CSV que posteriormente fueron llevados al repositorio central o DWH donde estructuraron los datos y se crearon las dimensiones y tablas definidas en el modelo multidimensional.
+Una vez se realizaron los procesos de ingesta de datos, estos se consolidaron en archivos CSV que posteriormente fueron llevados al repositorio central o DWH donde se estructuraron los datos y se crearon las dimensiones y tablas definidas en el modelo multidimensional.
 
 ![png](https://github.com/mroverssi/Recursos/blob/main/ArquitecturaProyecto.png)
 
