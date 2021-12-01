@@ -52,6 +52,15 @@ La arquitectura contiene cuatro componentes que se describen a continuación:
 
 * Propuesta de metodología para realizar la última etapa del proyecto
 
+La metodología para el desarrollo del proyecto consistió en tres fases principales:
+1.	Entendimiento y Organización. Entendimiento de las preguntas por parte del cliente y de los análisis que requería construir para facilitar la toma de decisiones, a partir de la información. Adicionalmente se desarrollaron los siguientes entregables: diseño de la arquitectura propuesta, perfilamiento de datos, tableros de control y análisis OLAP, diseño del modelo multidimensional.  
+2.	Desarrollo del proyecto. Para el desarrollo de cada uno de los entregables mencionados, los siguientes fueron aspectos clave:
+	Comunicar al cliente los hallazgos respecto al perfilamiento de datos donde se observaron datos faltantes, datos repetidos y se expusieron necesidades de información complementaria para el análisis.
+	Ser flexibles en cuanto a las necesidades manifestadas por el cliente, por ejemplo en una etapa avanzada del proyecto se incluyó información histórica para generar análisis de evolución de infraestructura de Aeropuertos. Así mismo, se desarrolló la capacidad de incorporar los nuevos datos y las mejoras en las fuentes de datos entregadas por el cliente, de forma rápida y eficaz.
+	Cumplimiento de los tiempos para el cierre de los entregables, para lograrlo fue importante simplificar la solución requerida en cada etapa, garantizando que de igual forma seguía cumpliendo con lo requerido por el cliente.
+	Para el desarrollo de los análisis y tableros de control, tener en cuenta los elementos de mayor interés para el cliente, así como las decisiones que se pueden tomar a partir del análisis por parte de los diferentes líderes y áreas del negocio.
+
+3.	Cierre del proyecto. Entrega de resultados consistentes con los requerimientos y necesidades manifestadas por el cliente, con una documentación comprensible y completa sobre cada uno de los entregables.
 
 
 # Entregable 4. Presentación a la junta directiva
