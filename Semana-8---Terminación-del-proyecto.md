@@ -35,6 +35,14 @@ Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de e
 # Entregable 3. Arquitectura de componentes del proyecto
 
 * Diagrama de arquitectura de componentes del proyecto
+
+La arquitectura contiene cuatro componentes que van desde la ingesta de la data hasta el uso de aplicaciones para su análisis, una vez esta ha explorada y se han validado indicadores de la calidad de los datos.
+El modelo de arquitectura propuesto permite realizar los análisis requeridos para responder las preguntas del negocio y generar información que permita tomar decisiones, los análisis se desarrollaron a través de Cubos OALP y Tableros de Control, en las herramientas allí descritas.
+Una vez se realizan los procesos de ingesta de datos, estos se consolidan en archivos CSV que posteriormente son llevados al repositorio central o DWH donde estructuran los datos y se crean las dimensiones y tablas definidas en el modelo multidimensional.
+
+![Arquitectura](https://github.com/mroverssi/Recursos/ArquitecturaProyecto.png)
+
+
 * Propuesta de metodología para realizar la última etapa del proyecto
 
 # Entregable 4. Presentación a la junta directiva
