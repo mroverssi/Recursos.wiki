@@ -29,6 +29,13 @@ Este análisis aporta nueva información para los usuarios que estén interesado
 ![OLAP Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
 
 
+## Análisis de la cantidad de pasajeros y carga con respecto al cambio en infraestructura de aeropuertos
+
+
+
+
+![OLAP Pasajeros y Carga vs Historia aeropuerto](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Historia_aeropuerto_Wiki.png)
+
 ## Análisis para identificar fabricantes y modelos de avión más recurrentes en aeropuertos
 ![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
 
