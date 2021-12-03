@@ -16,21 +16,21 @@ Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de e
 
 Este análisis permite visualizar la cantidad de vuelos frente al nivel de riesgo de los aeropuertos. Este nivel de riesgo, que se encuentra registrado en la columna _clase_ de la tabla de aeropuertos, indica la relación entre la gravedad y la probabilidad asociadas a que ocurra un accidente mayor en el aeropuerto. En la imagen se indican los niveles de riesgo más altos en color rojo, los de riesgo medio en naranja y los de riesgo bajo en verde. Asímismo, se indica que el nivel de gravedad es mayor para el valor **A** y menor para el valor **E**, mientras que la probabilidad es mayor en **5** y menor en **1**. Con los filtros disponibles se pueden realizar análisis particulares por año, categoría de aeropuerto, nivel de riesgo de aeropuerto, departamento y también se puede consultar directamente un aeropuerto de interés.
 
-Este análisis aporta nueva información a los usuarios que estén interesados en analizar la evolución de la exposición al riesgo, en este caso, desde la cantidad de vuelos nacionales realizados. Para realizar este análisis, se incorporaron los datos de la última versión de información entregada, almacenados tanto en la tabla de hechos como en las dimensiones.
+Este análisis aporta nueva información a los usuarios que estén interesados en analizar la evolución de la exposición al riesgo, en este caso, desde la cantidad de vuelos nacionales realizados con respecto al riesgo de aeropuertos. Para realizar este análisis, se incorporaron los datos de la última versión de información entregada, almacenados tanto en la tabla de hechos como en las dimensiones.
 
 ![OLAP Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
 
-## Análisis para identificar fabricantes y modelos de avión más recurrentes en aeropuertos
+## Análisis para identificar la evolución de la cantidad de vuelos con respecto a la categoría de turbulencia WTC de aeronaves
 
+Este análisis permite visualizar la cantidad de vuelos en un aeropuerto según la categoría de turbulencia WTC de las aeronaves asociadas a este tráfico. El WTC, del inglés _Wake Turbulence Category_, es un atributo estándar asociado a cada tipo de aeronave, el cual indica el nivel de turbulencia que genera en el aterrizaje o en el despegue. Sus valores pueden ser bajo **L**, medio - bajo **L/M**, medio **M** o alto **H**. En la imagen se muestra el registro histórico de la cantidad de vuelos según el WTC mediante una tabla y una gráfica. Los filtros disponibles permiten analizar la información por año para el aeropuerto seleccionado.
 
-![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
-
-## Análisis para identificar la evolución de la cantidad de vuelos con respecto al nivel de turbulencia que se genera (WTC)
-
-
+Este análisis aporta nueva información para los usuarios que estén interesados en estudiar la evolución del grado de turbulencia generada por aeronaves, es este caso, desde la característica WTC de los aviones que utilizan un aeropuerto en particular. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
 
 ![OLAP Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
 
+
+## Análisis para identificar fabricantes y modelos de avión más recurrentes en aeropuertos
+![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
 
 ## Análisis para identificar rutas con mayor cantidad de sillas desaprovechadas
 ![OLAP Rutas vs Sillas desaprovechadas](https://github.com/mroverssi/Recursos/blob/main/Rutas_Sillas_desaprovechadas_Wiki.png)
