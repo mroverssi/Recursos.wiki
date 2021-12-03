@@ -16,7 +16,7 @@ Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de e
 
 Este análisis permite visualizar la cantidad de vuelos frente al nivel de riesgo de los aeropuertos. Este nivel de riesgo, que se encuentra registrado en la columna _clase_ de la tabla de aeropuertos, indica la relación entre la gravedad y la probabilidad asociadas a que ocurra un accidente mayor en el aeropuerto. En la imagen se indican los niveles de riesgo más altos en color rojo, los de riesgo medio en naranja y los de riesgo bajo en verde. Asímismo, se indica que el nivel de gravedad es mayor para el valor **A** y menor para el valor **E**, mientras que la probabilidad es mayor en **5** y menor en **1**. Con los filtros disponibles se pueden realizar análisis particulares por año, categoría de aeropuerto, nivel de riesgo de aeropuerto, departamento y también se puede consultar directamente un aeropuerto de interés.
 
-Este análisis aporta nueva información a los usuarios que estén interesados en analizar la evolución de la exposición al riesgo, en este caso, desde la cantidad de vuelos nacionales realizados.
+Este análisis aporta nueva información a los usuarios que estén interesados en analizar la evolución de la exposición al riesgo, en este caso, desde la cantidad de vuelos nacionales realizados. Para realizar este análisis, se incorporaron los datos de la última versión de información entregada, almacenados tanto en la tabla de hechos como en las dimensiones.
 
 ![OLAP Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
 
