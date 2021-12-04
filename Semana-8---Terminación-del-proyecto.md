@@ -44,6 +44,7 @@ Este análisis aporta nueva información para los usuarios que analicen el impac
 ## Análisis para identificar rutas con mayor cantidad de sillas desaprovechadas
 ![OLAP Rutas vs Sillas desaprovechadas](https://github.com/mroverssi/Recursos/blob/main/Rutas_Sillas_desaprovechadas_Wiki.png)
 
+En este [enlace](https://github.com/mroverssi/Recursos/blob/main/Cubo.jpg) se presenta la estructura del cubo OLAP asociado al esquema estrella de la base de datos.
 
 # Entregable 3. Arquitectura de componentes del proyecto
 
