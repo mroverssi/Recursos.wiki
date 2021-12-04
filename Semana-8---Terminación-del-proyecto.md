@@ -59,9 +59,13 @@ Una vez se realizaron los procesos de ingesta de datos, estos se consolidaron en
 * Descripción de los componentes de la Arquitectura del proyecto
 
 La arquitectura contiene cuatro componentes que se describen a continuación:
+
 •	Ingesta: consiste en la ingesta de los datos provenientes de fuentes de datos estructuradas que se utilizaron para el desarrollo del proyecto, tanto las entregadas por el negocio como fuentes externas complementarias. Para este proyecto no se usaron fuentes no estructuradas.
+
 •	Consolidación: este componente incluye el uso de herramientas como PySpark y SQL para la exploración y preparación de los datos que se requieren según el modelo multidimensional propuesto.
+
 •	Transformación: este componente incluye la transformación de los datos en las dimensiones establecidas para el proyecto, así como la definición de las llaves y cálculos de datos requeridos para los análisis. 
+
 •	Análisis: este componente permite integrar diferentes herramientas para explotar la información y generar los análisis requeridos.
 
 
