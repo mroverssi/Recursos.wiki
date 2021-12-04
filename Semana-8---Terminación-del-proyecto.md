@@ -20,14 +20,6 @@ Este análisis aporta nueva información a los usuarios que estén interesados e
 
 ![OLAP Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
 
-## Análisis para identificar la evolución de la cantidad de vuelos con respecto a la categoría de turbulencia WTC de aeronaves
-
-Este análisis permite visualizar la cantidad de vuelos en un aeropuerto según la categoría de turbulencia WTC de las aeronaves asociadas a este tráfico. El WTC, del inglés _Wake Turbulence Category_, es un atributo estándar asociado a cada tipo de avión, el cual indica el nivel de turbulencia que genera durante el aterrizaje o el despegue. Sus valores pueden ser bajo **L**, medio - bajo **L/M**, medio **M** o alto **H**. En la imagen se muestra el registro histórico de la cantidad de vuelos según el WTC mediante una tabla y una gráfica. Los filtros disponibles permiten analizar la información por año para el aeropuerto seleccionado.
-
-Este análisis aporta nueva información para los usuarios que estén interesados en estudiar la evolución del grado de turbulencia generada por aeronaves, es este caso, desde la característica WTC de los aviones que utilizan un aeropuerto en particular. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
-
-![OLAP Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
-
 
 ## Análisis de la cantidad de pasajeros y carga con respecto al cambio en infraestructura de aeropuertos
 
@@ -38,7 +30,21 @@ Este análisis aporta nueva información para los usuarios que analicen el impac
 
 ![OLAP Pasajeros y Carga vs Historia aeropuerto](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Historia_aeropuerto_Wiki.png)
 
+## Análisis para identificar la evolución de la cantidad de vuelos con respecto a la categoría de turbulencia WTC de aeronaves
+
+Este análisis permite visualizar la cantidad de vuelos en un aeropuerto según la categoría de turbulencia WTC de las aeronaves asociadas a este tráfico. El WTC, del inglés _Wake Turbulence Category_, es un atributo estándar asociado a cada tipo de avión, el cual indica el nivel de turbulencia que genera durante el aterrizaje o el despegue. Sus valores pueden ser bajo **L**, medio - bajo **L/M**, medio **M** o alto **H**. En la imagen se muestra el registro histórico de la cantidad de vuelos según el WTC mediante una tabla y una gráfica. Los filtros disponibles permiten analizar la información por año para el aeropuerto seleccionado.
+
+Este análisis aporta nueva información para los usuarios que estén interesados en estudiar la evolución del grado de turbulencia generada por aeronaves, es este caso, desde la característica WTC de los aviones que utilizan un aeropuerto en particular. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
+
+![OLAP Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
+
+
 ## Análisis para identificar fabricantes y modelos de avión más recurrentes en aeropuertos
+
+Este análisis agrupa la cantidad de vuelos realizados para los aeropuertos seleccionados según el tipo de avión. Para cada tipo de avión se indica el fabricante, el tipo de motor y la cantidad de motores que tiene. La información se clasifica en las columnas por años y los filtros permiten seleccionar departamentos, años o categoría de aeropuertos.
+
+Este análisis aporta nueva información para los usuarios que estén interesados en analizar los tipos de avión que circulan en cada aeropuerto con fines de ajustar o mejorar los servicios de mantenimiento que se pueden llegar a prestar, tanto en entrenamiento del personal técnico como en la gestión logística de repuestos. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
+
 ![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
 
 ## Análisis para identificar rutas con mayor cantidad de sillas desaprovechadas
