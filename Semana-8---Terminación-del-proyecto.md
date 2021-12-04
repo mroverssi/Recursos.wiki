@@ -31,7 +31,7 @@ Este análisis aporta nueva información para los usuarios que estén interesado
 
 ## Análisis de la cantidad de pasajeros y carga con respecto al cambio en infraestructura de aeropuertos
 
-Este análisis permite visualizar, mediante una tabla y una gráfica, la cantidad de pasajeros y carga transportada con respecto a las modificaciones realizadas en la pista de aterrizaje de un aeropuerto seleccionado, particularmente en su longitud. En las filas de la tabla se presentan las cantidades de pasajeros o de carga por año, indicando la longitud de la pista correspondiente para cada periodo, mientras que en las columnas se clasifican estas cantidades con respecto a la fecha en que estuvieron vigentes los cambios en la infraestructura del aeropuerto.
+Este análisis permite visualizar, mediante una tabla y una gráfica, la cantidad de pasajeros y carga transportada con respecto a las modificaciones realizadas en la pista de aterrizaje de un aeropuerto seleccionado, particularmente en su longitud. En las filas de la tabla se presentan las cantidades de pasajeros o de carga por año, indicando la longitud de la pista correspondiente para cada periodo, mientras que en las columnas se clasifican estas cantidades con respecto a la fecha en que estuvieron vigentes los cambios en la infraestructura del aeropuerto. La gráfica presenta la misma información en un diagrama de barras.
 
 Este análisis aporta nueva información para los usuarios que analicen el impacto de los cambios en infraestuctura  con respecto al aprovechamiento de su capacidad. Para realizar este análisis, se incorporó la dimensión de _aeropuertos_ con la historia en los atributos de infraestructura.
 
