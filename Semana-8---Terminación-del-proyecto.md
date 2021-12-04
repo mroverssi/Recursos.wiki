@@ -13,6 +13,8 @@ Este análisis permite visualizar la cantidad de vuelos frente al nivel de riesg
 
 Este análisis aporta nueva información a los usuarios que estén interesados en analizar la evolución de la exposición al riesgo, en este caso, desde la cantidad de vuelos nacionales realizados con respecto al riesgo de aeropuertos. Para realizar este análisis, se incorporaron los datos de la última versión de información entregada, almacenados tanto en la tabla de hechos como en las dimensiones.
 
+Este análisis puede facilitar la toma de decisiones respecto a la gestión de riesgos de seguridad operacional, al evidenciar si se presenta alguna alerta respecto al incremento de vuelos clasificados en altos niveles de tolerabilidad al riesgo o si por el contrario, todo evoluciona dentro de los parámetros normales.
+
 ![OLAP Vuelos vs Riesgo aeropuertos](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Riesgo_aeropuerto_Wiki.png)
 
 
@@ -22,6 +24,7 @@ Este análisis permite visualizar, mediante una tabla y una gráfica, la cantida
 
 Este análisis aporta nueva información para los usuarios que analicen el impacto de los cambios en infraestuctura  con respecto al aprovechamiento de su capacidad. Para realizar este análisis, se incorporó la dimensión de _aeropuertos_ con la historia en los atributos de infraestructura.
 
+Este análisis puede facilitar la toma de decisiones respecto a las modificaciones en la infraestructura de un aeropuerto, por ejemplo, para determinar si las mejoras realizadas cumplieron el objetivo o si es posible que a futuro se requieran mejoras adicionales. Así mismo puede ser útil para evidenciar con mayor claridad el impacto de una mejora en infraestructura, para que sea tenido en cuenta en los análisis de factibilidad de otros aeropuertos que planeen realizar modificaciones en su infraestructura.
 
 ![OLAP Pasajeros y Carga vs Historia aeropuerto](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Historia_aeropuerto_Wiki.png)
 
@@ -29,7 +32,7 @@ Este análisis aporta nueva información para los usuarios que analicen el impac
 
 Este análisis permite visualizar la cantidad de vuelos en un aeropuerto según la categoría de turbulencia WTC de las aeronaves asociadas a este tráfico. El WTC, del inglés _Wake Turbulence Category_, es un atributo estándar asociado a cada tipo de avión, el cual indica el nivel de turbulencia que genera durante el aterrizaje o el despegue. Sus valores pueden ser bajo **L**, medio - bajo **L/M**, medio **M** o alto **H**. En la imagen se muestra el registro histórico de la cantidad de vuelos según el WTC mediante una tabla y una gráfica. Los filtros disponibles permiten analizar la información por año para el aeropuerto seleccionado.
 
-Este análisis aporta nueva información para los usuarios que estén interesados en estudiar la evolución del grado de turbulencia generada por aeronaves, es este caso, desde la característica WTC de los aviones que utilizan un aeropuerto en particular. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
+Este análisis aporta nueva información para los usuarios que estén interesados en estudiar la evolución del grado de turbulencia generada por aeronaves, es este caso, desde la característica WTC de los aviones que utilizan un aeropuerto en particular. Así mismo, es posible tomar decisiones y generar planes de acción si se evidencia algún cambio fuerte en el numero de vuelos realizados por aeronaves que generen mayores niveles de turbulencia. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
 
 ![OLAP Vuelos vs WTC](https://github.com/mroverssi/Recursos/blob/main/Vuelos_WTC_Wiki.png)
 
@@ -38,7 +41,7 @@ Este análisis aporta nueva información para los usuarios que estén interesado
 
 Este análisis agrupa la cantidad de vuelos realizados para los aeropuertos seleccionados según el tipo de avión. Para cada tipo de avión se indica el fabricante, el tipo de motor y la cantidad de motores que tiene. La información se clasifica en las columnas por años y los filtros permiten seleccionar departamentos, años o categoría de aeropuertos.
 
-Este análisis aporta nueva información para los usuarios que estén interesados en analizar los tipos de avión que circulan en cada aeropuerto con fines de ajustar o mejorar los servicios de mantenimiento que se pueden llegar a prestar, tanto en entrenamiento del personal técnico como en la gestión logística de repuestos. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
+Este análisis aporta nueva información para los usuarios que estén interesados en analizar los tipos de avión que circulan en cada aeropuerto con fines de ajustar o mejorar los servicios de mantenimiento que se pueden llegar a prestar, tanto en entrenamiento del personal técnico como en la gestión logística de repuestos. Así mismo tomar decisiones sobre cambios o requerimientos específicos para el mantenimiento o disponibilidad de repuestos, según la evolución del tráfico en vuelos por tipos de avión. Para realizar este análisis, se incorporó una [fuente](https://github.com/mroverssi/Recursos/wiki/Semana-7---Integraci%C3%B3n-de-fuentes-de-datos-y-propuesta-de-nuevos-an%C3%A1lisis#fuente-1-the-opensky-network---caracter%C3%ADsticas-de-tipos-de-aeronave) externa de datos en la dimensión _tipo_equipo_.
 
 ![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
 
