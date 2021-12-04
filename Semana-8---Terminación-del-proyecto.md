@@ -49,14 +49,14 @@ Este análisis aporta nueva información para los usuarios que estén interesado
 
 # Entregable 3. Arquitectura de componentes del proyecto
 
-* Diagrama de arquitectura de componentes del proyecto
+## Diagrama de arquitectura de componentes del proyecto
 
 La arquitectura contiene cuatro componentes que van desde la ingesta de la data hasta el uso de aplicaciones para su análisis. El modelo de arquitectura propuesto permite realizar los análisis requeridos para responder las preguntas del negocio y generar información que permita tomar decisiones, los análisis se desarrollaron a través de Cubos OLAP y Tableros de Control, en las herramientas allí descritas.
 Una vez se realizaron los procesos de ingesta de datos, estos se consolidaron en archivos CSV que posteriormente fueron llevados al repositorio central o DWH donde se estructuraron los datos y se crearon las dimensiones y tablas definidas en el modelo multidimensional.
 
 ![png](https://github.com/mroverssi/Recursos/blob/main/ArquitecturaProyecto.png)
 
-* Descripción de los componentes de la Arquitectura del proyecto
+## Descripción de los componentes de la Arquitectura del proyecto
 
 La arquitectura contiene cuatro componentes que se describen a continuación:
 
@@ -69,7 +69,7 @@ La arquitectura contiene cuatro componentes que se describen a continuación:
 •	Análisis: este componente permite integrar diferentes herramientas para explotar la información y generar los análisis requeridos.
 
 
-* Propuesta de metodología para realizar la última etapa del proyecto
+## Propuesta de metodología para realizar la última etapa del proyecto
 
 La metodología para el desarrollo del proyecto consistió en tres fases principales:
 1.	Entendimiento y Organización. Entendimiento de las preguntas por parte del cliente y de los análisis que requería construir para facilitar la toma de decisiones, a partir de la información. Adicionalmente se desarrollaron los siguientes entregables: diseño de la arquitectura propuesta, perfilamiento de datos, tableros de control y análisis OLAP, diseño del modelo multidimensional.  
