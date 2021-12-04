@@ -8,10 +8,6 @@ Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de e
 
 # Entregable 2. Últimos análisis desarrollados
 
-* Últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso
-* Código para poderlos ejecutar
-* Descripción corta del análisis e imágenes de los mismos
-
 ## Análisis para identificar la evolución de la cantidad de vuelos con respecto al nivel de riesgo de aeropuertos
 
 Este análisis permite visualizar la cantidad de vuelos frente al nivel de riesgo de los aeropuertos. Este nivel de riesgo, que se encuentra registrado en la columna _clase_ de la tabla de aeropuertos, indica la relación entre la gravedad y la probabilidad asociadas a que ocurra un accidente mayor en el aeropuerto. En la imagen se indican los niveles de riesgo más altos en color rojo, los de riesgo medio en naranja y los de riesgo bajo en verde. Asímismo, se indica que el nivel de gravedad es mayor para el valor **A** y menor para el valor **E**, mientras que la probabilidad es mayor en **5** y menor en **1**. Con los filtros disponibles se pueden realizar análisis particulares por año, categoría de aeropuerto, nivel de riesgo de aeropuerto, departamento y también se puede consultar directamente un aeropuerto de interés.
@@ -47,10 +43,7 @@ Este análisis aporta nueva información para los usuarios que estén interesado
 
 ![OLAP Vuelos vs Tipo de avión](https://github.com/mroverssi/Recursos/blob/main/Vuelos_Tipo_avion_Wiki.png)
 
-## Análisis para identificar rutas con mayor cantidad de sillas desaprovechadas
-![OLAP Rutas vs Sillas desaprovechadas](https://github.com/mroverssi/Recursos/blob/main/Rutas_Sillas_desaprovechadas_Wiki.png)
-
-En este [enlace](https://github.com/mroverssi/Recursos/blob/main/Cubo.jpg) se presenta la estructura del cubo OLAP asociado al esquema estrella de la base de datos.
+**En este [enlace](https://github.com/mroverssi/Recursos/blob/main/Cubo.jpg) se presenta la estructura del cubo OLAP asociado al esquema estrella de la base de datos.**
 
 # Entregable 3. Arquitectura de componentes del proyecto
 
