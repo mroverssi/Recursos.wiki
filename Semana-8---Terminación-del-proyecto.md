@@ -3,8 +3,7 @@
 ## Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto
 ![](https://github.com/mroverssi/Recursos/blob/06cfebb27b72e050be0173eae8ad07d28c71b022/Proyecto%20Final/DatabaseDiagramfinalv2.png)
 ## Descripción con la justificación de los últimos ajustes realizados
-Los últimos ajustes al modelo son los relacionados con la dimensión "Tipo de equipo" y los analísis propuestos a partir de está dimensión. 
-
+Los últimos ajustes al modelo son los relacionados con la inclusión de la historia en la dimensión aeropuertos con el propósito de analizar la relación entre los cambios en la infraestructura de los aeropuertos a través de los años y las medidas de la tabla de hechos. Con este cambio se realizó el [Análisis de la cantidad de pasajeros y carga con respecto al cambio en infraestructura de aeropuertos](https://github.com/mroverssi/Recursos/wiki/Semana-8---Terminaci%C3%B3n-del-proyecto#an%C3%A1lisis-de-la-cantidad-de-pasajeros-y-carga-con-respecto-al-cambio-en-infraestructura-de-aeropuertos). El otro cambio importante fue la adición de la dimensión "Tipo de Equipo"  que agregada datos al análisis referentes a los atributos relacionados a los tipos de aeronaves que utilizan los aeropuertos en Colombia. Con esta nueva dimensión se pueden realizar análisis como el [Análisis para identificar la evolución de la cantidad de vuelos con respecto a la categoría de turbulencia WTC de aeronaves](https://github.com/mroverssi/Recursos/wiki/Semana-8---Terminaci%C3%B3n-del-proyecto#an%C3%A1lisis-para-identificar-la-evoluci%C3%B3n-de-la-cantidad-de-vuelos-con-respecto-a-la-categor%C3%ADa-de-turbulencia-wtc-de-aeronaves).
 
 # Entregable 2. Últimos análisis desarrollados
 
