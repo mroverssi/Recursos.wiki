@@ -84,12 +84,7 @@ La metodología para el desarrollo del proyecto consistió en tres fases princip
 
 # Entregable 4. Presentación a la junta directiva
 
-Video de máximo 5 minutos mostrando:
-* Uso de los análisis realizados
-* Actores beneficiados con los análisis
-* Acciones o decisiones que pueden tomar esos actores con los análisis
-* Publicar en Padlet
-
+[Enlace al video](https://www.youtube.com/watch?v=iPnztN7FmSc)
 
 # Entregable 5. Evaluación del video de otro grupo
 
