@@ -86,6 +86,8 @@ La metodología para el desarrollo del proyecto consistió en tres fases princip
 
 [Enlace al video](https://www.youtube.com/watch?v=iPnztN7FmSc)
 
+[Enlace publicación en Padlet](https://uniandes.padlet.org/miadvirtualmde/tk6fqm9rfqrygqu7)
+
 # Entregable 5. Evaluación del video de otro grupo
 
 Publicar evaluación en Padlet. Debe incluir comentarios y calificación asociados a los siguientes criterios:
