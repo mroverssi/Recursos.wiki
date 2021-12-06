@@ -95,4 +95,5 @@ Publicar evaluación en Padlet. Debe incluir comentarios y calificación asociad
 * (20%) Lenguaje utilizado, calidad de las imágenes y del sonido
 
 [Registro de Evaluación a Grupo 22](https://github.com/mroverssi/Recursos/blob/main/Calificaci%C3%B3n%20Video%20Grupo%2022.pdf)
+
 [Enlace Evaluación en Padlet](https://uniandes.padlet.org/miadvirtualmde/tk6fqm9rfqrygqu7)
