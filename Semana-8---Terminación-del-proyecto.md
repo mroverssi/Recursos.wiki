@@ -93,3 +93,6 @@ La metodología para el desarrollo del proyecto consistió en tres fases princip
 Publicar evaluación en Padlet. Debe incluir comentarios y calificación asociados a los siguientes criterios:
 * (80%) Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.
 * (20%) Lenguaje utilizado, calidad de las imágenes y del sonido
+
+[Registro de Evaluación a Grupo 22](https://github.com/mroverssi/Recursos/blob/main/Calificaci%C3%B3n%20Video%20Grupo%2022.pdf)
+[Enlace Evaluación en Padlet](https://uniandes.padlet.org/miadvirtualmde/tk6fqm9rfqrygqu7)
